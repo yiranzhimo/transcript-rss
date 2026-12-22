@@ -1,0 +1,179 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.000
+When my oldest daughter was 6, she told us she wanted to play the cello. Having seen Jenna Ortega play Paint It Black as Wednesday on the popular Netflix series, she asked us to buy her one. We told her we'd rent the cello, get her lessons, and if she stuck with it, we'd buy it.
+
+2
+00:00:00.000 --> 00:00:01.000
+3 years on, we have successfully purchased that cello in a rent-to-own agreement. She's stuck with it and is now performing in her school's concerts. As anyone with an instrument knows, playing it is not always easy. I've been playing the drums on and off since I was 10, and I'm still learning new things, but it's still worth the time to do it if you care.
+
+3
+00:00:00.000 --> 00:00:01.000
+Something I've been saying all year, especially when someone tells me they use AI to write for them because they're not a good writer is you don't get good at things by not doing them. We've also lived most of our lives without AI and have accumulated skills and experiences that we don't want to atrophy. So as we go into 2027, I wanted to talk about how solopreneurs can approach AI in a way that lets us continue to grow by actually doing the work we need to do and taking the stuff we don't need to do off of our plate.
+
+4
+00:00:00.000 --> 00:00:01.000
+Hey everybody, and welcome to another episode of The Streamlined Solopreneur, where I give solo business owners systems and tools to run their business so they can stop working 60 hours a week and instead spend time with their family. I'm your host, Joe Casabona, and let's get into it.
+
+5
+00:00:00.000 --> 00:00:01.000
+So the first thing to remember is that AI has changed a lot this year and will continue to evolve in 2027. It will probably get better at certain tasks. IT, and by IT here, I mean the tech companies making it, will certainly try to convince us that this is true.
+
+6
+00:00:00.000 --> 00:00:01.000
+In 2026, 2 places I feel AI got really good at are coding and connecting. Vibe coding or prompt programming, agentic coding, or whatever you wanna call it, is now a perfectly reasonable thing to do if you want a bespoke or deeply personalized tool. I was able to use it to save myself nearly $2,000 a year.
+
+7
+00:00:00.000 --> 00:00:01.000
+Similarly, lots of services have introduced connectors so that you can use your large language model of choice with them. That means asking Claude or ChatGPT to do something inside of an app or connecting to get data out of it so Claude or ChatGPT can do something with it. And we can be reasonably sure that it's going to get done the right way.
+
+8
+00:00:00.000 --> 00:00:01.000
+Claude is now my primary way of interacting with Notion, vidIQ, and GitHub, and it's a very common way for me to interact with Todoist and Kit. But both of those advances still require something important from us: judgment, taste, and accountability. We can say all we want about how AI is going to change the landscape in 2027 and beyond, but we don't really know. We're taking guesses.
+
+9
+00:00:00.000 --> 00:00:01.000
+Dario Amadei has said that he doesn't know how AI works, which is probably an insane lie to get more people to give him money. But it is true that we don't know where AI is going to go in 2027. And so we need to remember the most important principles, and that is that AI cannot do things that require judgment, taste, and accountability. It's also why we need to remember that AI is for tasks and not craft.
+
+10
+00:00:00.000 --> 00:00:01.000
+One way to remember that AI is for tasks and not craft is that it's basically really good automation. And in this instance, I mean good to mean it can do a lot with inconsistent triggers and a bunch of context that traditional automations don't have.
+
+11
+00:00:00.000 --> 00:00:01.000
+So one example of this is in Claude Duet. It found an email from October that I was supposed to follow up on 4 weeks later, and I never did. It surfaced it, and it gathered the data for me because this was a sponsorship post-campaign report. So it actually gathered the data for me, and I was able to put that in an email and recommend my own follow-up campaign for it.
+
+12
+00:00:00.000 --> 00:00:01.000
+The idea that AI is really good at automation actually lends itself perfectly to the 2 big advances of AI in 2026. Connectors mean that you could get your large language model to talk to multiple apps and send information to them and get information from them. I've used this very effectively. Hey Claude, get this stuff from my call recorder and add my tasks to Todoist. Get stuff from my call recorder and put it into my voice of customer file in Obsidian. Look through my inbox for things I need to do. Look through my inbox and update my CRM with people I need to follow up with
+
+13
+00:00:00.000 --> 00:00:01.000
+All of that is really good. And with Claude Code, or just coding agents in general, you can have some coding agent or harness write some custom code to help you automate or otherwise perform a task. I've done this to write simple custom apps with APIs, like managing my RSS.com podcast and writing custom Stream Deck plugins.
+
+14
+00:00:00.000 --> 00:00:01.000
+And the key here is that the app that AI writes doesn't need to rely on AI. So instead of telling Claude, hey, pull this episode information from Notion and upload it to RSS.com, I say Send the information from Notion to this script to upload everything to RSS.com. That way, you're not creating a dependency on some third-party tool like a large language model you might not be using in a couple of months, but you're also not subject to the app changing because the model changes.
+
+15
+00:00:00.000 --> 00:00:01.000
+And I'll talk about this more when I get into the things I tried using Claude for that didn't work out this year. But when you do something that is model-dependent, there can be a dramatic change in the outcome of the task. And that totally undermines why we're automating in the first place, which is we want a task to be performed predictably.
+
+16
+00:00:00.000 --> 00:00:01.000
+So there's the task. What about the craft? Before we get into the craft, I do want to mention that if you are enjoying this episode and you want a nice summary, a cheat sheet, if you will, for how you can use AI in 2027, you can head over to streamlined.fm/cheatsheets right now. This is a perfect task for AI, in my opinion. I give it a PDF template, I give it the transcript, I say make the cheat sheet, and I review it so I don't have to create the graphics and figure out the things that I wanna put in here. I have laid this episode out pretty clearly, and AI is very good at figuring out my ultimate points, but I do review it before I send it off to you.
+
+17
+00:00:00.000 --> 00:00:01.000
+So you can get the cheat sheet for this episode and a lot of my videos on my YouTube channel. Each one should help you save an hour a week. So if you go over to streamlined.fm/cheatsheets, put in your email address, You'll get the entire cheat sheet database, and you will get emailed anytime a new cheat sheet is added. Once again, that's over at streamlined.fm/cheatsheets.
+
+18
+00:00:00.000 --> 00:00:01.000
+Okay, so how do you keep the craft for yourself? I was talking to my friend Zach recently and he told me that something I mentioned at a conference really influenced him. It was when you are stuck, instead of running to AI, go for a 20-minute walk. I love that this resonated with him because it's something I often recommend. It takes away the easy out and actually forces you to think about the problem.
+
+19
+00:00:00.000 --> 00:00:01.000
+That means that you will come up with the ideas you use for the solution instead of letting AI do it. And the ideas are the most important part of our work. The ideas that we come up with are a combination of our expertise and our experience and where our head is at that moment. And this is another justification for people who let AI write for them, right? Well, it's my idea. But if you use AI to come up with ideas and then you use AI to write it, none of that is yours.
+
+20
+00:00:00.000 --> 00:00:01.000
+I often hear AI generation as a good way to use AI, and I've likely said it before, but the truth is it's not. AI is doing word math, word calculation, not coming up with new ideas. In fact, the very way large language models work is it's not inventing new stuff. It is giving you the most statistically likely answer.
+
+21
+00:00:00.000 --> 00:00:01.000
+If Galileo had asked AI about the idea that the Earth actually revolves around the Sun, it would've told him he was wrong because all other conventional knowledge besides Copernicus, I think, said that the sun revolves around the Earth. And sure, AI is sycophantic, and it would've told him he's wrong in a nice way, but it wouldn't have come up with this new idea that the Earth actually revolves around the Sun.
+
+22
+00:00:00.000 --> 00:00:01.000
+So if you are struggling, if you're stuck on a problem, instead of running to AI, go for a walk or find a bench or a park with a pen and a notebook and write some notes down. Do some good old-fashioned brainstorming. I recommend at least 20 minutes to really get the juices flowing. Again, you need to think about a problem for more than 5 minutes to come up with a good solution.
+
+23
+00:00:00.000 --> 00:00:01.000
+And then once you do some good brainstorming with your own ideas and thoughts, if you want to use AI to help you research those ideas or poke holes in it, by all means, as long as you're automating the research process, having it find sources for you to read.
+
+24
+00:00:00.000 --> 00:00:01.000
+Surfacing other ideas that are out on the internet to compare them against yours. As long as you're doing that and not asking it for its “opinion on your ideas”. Remember, AI is a word calculator. It doesn't have an opinion, it doesn't have feelings, and it's also sycophantic. So it will tell you it thinks your idea is a “good idea”. The point of all of this is that you're actually doing the hard part. You're using your brain to come up with something that you can run with instead of getting the average of the AI's training.
+
+25
+00:00:00.000 --> 00:00:01.000
+A couple of months ago, my daughter was practicing cello when, for the first time, I heard an unmistakable melody. It was Paint It Black. She didn't need to tell me she was playing it. I knew immediately. I'm so proud of her for deciding to learn something new and sticking with it and doing the hard work to get to where she is now. At any point, she could have decided that she wasn't good at it, that it was too hard to keep doing it. But now she stands out. After all, how many kids actually play the cello?
+
+26
+00:00:00.000 --> 00:00:01.000
+If we want to stand out, we need to make sure that we don't just let AI do something we've deemed too hard to do. Whether that's keeping and advancing the thing we're good at or learning something new in pursuit of helping our clients and customers better.
+
+27
+00:00:00.000 --> 00:00:01.000
+Now, before we wrap up here, I want to put my cards on the table. I want to have some accountability here, and I want to tell you the ways that I used AI this year, both the good and the bad, and how I think I'll use it in 2027.
+
+28
+00:00:00.000 --> 00:00:01.000
+So first, let's talk about how I used it in 2026, the ways that worked. As I mentioned, vibe coding writing programs worked super well. My daily 3-task journal app- I use it every day. Well, every weekday. It's amazing. I have a custom cocktails app that I use and love. 
+I have Stream Deck plugins. I'm using a teleprompter app I vibe-coded to read my notes, and it has voice detection in a way that Elgato's prompter app never could do. So I have lots of little coded tools that help me do a job better. So that worked like gangbusters.
+
+29
+00:00:00.000 --> 00:00:01.000
+My daily call sweep, where it will go through all of the calls I had in a day and ask questions that I didn't think to ask during the call. It will add my action items to Todoist, and it will put any voice of customer stuff in my voice of customer file. Plus, if I explain something, it will mark that as a potential content idea in my content ideas database in Notion. So that works amazingly.
+
+30
+00:00:00.000 --> 00:00:01.000
+Inbox sweep is very similar. It'll pull out questions that I get for potential content, and it'll add action items to Todoist for me. I use it for copy editing, so it never touches any of my writing, but I will have it look for typos and not logical fallacies, but inconsistencies in the writing. It's like, okay, at that. Sometimes I'm like, a human would not interpret this the way this program has. And it's like, sure, you're right.
+
+31
+00:00:00.000 --> 00:00:01.000
+But that works really well editing with ChatCut. So editing these episodes and my videos with ChatCut has been really good. Organizing Kit data. Using Kit kind of sucks sometimes, especially doing bulk stuff. So using the large language model in Kit's MCP to tag things en masse, or I used it to figure out the first names of people who weren't signing up for first name, with their first names. I used it to look for weird email addresses that were probably spam. So it's done a lot of stuff like that. It's been really good. And deeper dives on that sort of data are really good. Like number crunching is really good.
+
+32
+00:00:00.000 --> 00:00:01.000
+Interacting with Notion, I barely interact with Notion myself anymore. I usually just have the large language model do it. And then publishing podcasts and packaging has been really good. Both of my podcast hosts have an API. And so I used Claude to write a Python script to send information from Notion to the podcast host. And yes, I do use it to write the summary, the description, and gather show notes. The descriptions are getting better, but that's usually cuz I say to start with the story that I start with. So, I'm not leaving much room for interpretation.
+
+33
+00:00:00.000 --> 00:00:01.000
+So that's how it's really worked out. The ways I tried to use it in 2026 were ways it didn't work out. Planning my YouTube channel. I probably did this quarterly, and I thought, oh, this time this plan is good. And all of them sucked because I wasn't really thinking about what my YouTube channel is or who I'm trying to help.
+
+34
+00:00:00.000 --> 00:00:01.000
+I was outsourcing that thinking to the large language model, and I fooled myself because I was like, well, I'm using data. It's looking at vidIQ. It's looking at YouTube analytics, and it's telling me what's popular, but I wasn't thinking about who I'm trying to help. And so that's changed. I've been seeing appreciable growth since moving off of the last AI-generated plan and actually just doing it myself. And so that didn't work out. I subjected myself to a little bit of AI brain rot there because YouTube is hard. So that didn't work out.
+
+35
+00:00:00.000 --> 00:00:01.000
+Products too. You know, I'm like, oh, let's use my voice of customer to come up with a product. That never really worked out. My best product of the year is the Solo Ops Toolkit Pro membership. And I came up with all of that with me and my mastermind. Like, shout-out to my Creator Science mastermind group. They're amazing.
+
+36
+00:00:00.000 --> 00:00:01.000
+YouTube thumbnails and images. I just hate the way I look. So I did an experiment with this. I wanted to have an informed opinion about this. And the thumbnails it came up with did not improve my click-through rate and I think looked like garbage. So that didn't work out. 
+Focus on stuff. I talked about this in a previous episode with project thrashing. That definitely happened to me this year. AI got more capable, and so I was more distracted by trying to use it to do a lot more stuff.
+
+37
+00:00:00.000 --> 00:00:01.000
+And then the last thing here, and this is kind of what I alluded to with changes in the model, but just random weirdness from changes in the model or just something else that was impacting the large language model that day. And so that stuff doesn't work out because you want your computer usage to be predictable. And if you don't use AI in an intentional, conscientious way, it's not going to be predictable, and you're going to end up fighting it.
+
+38
+00:00:00.000 --> 00:00:01.000
+Okay, so how will I use AI in 2027? Well, as I said, it's hard to predict. If you asked me in December 2025 how I'm gonna use it in 2026, writing apps would not have been on that list. Writing prototypes might have been. But writing apps would not have been letting it connect to certain things, like my Gmail wouldn't have been on that list. But here we are. So I'm gonna give a pretty uncreative answer here, but crunching data, more app development. I'll continue to edit a lot of the same. I think it's gonna get better at those functions.
+
+39
+00:00:00.000 --> 00:00:01.000
+The biggest change will be proactive AI. And so I did an episode about Proactive AI recently too. And again, Proactive AI is basically a time-triggered prompt to look at the stuff you've connected to it and surface things you might have missed. It does an okay job. Like I said, there was that a couple of really good instances where like I should have followed up or it gathered data that would've taken me longer to gather, but it also just recommends a bunch of stuff that I wouldn't think about, right? And so, you know, if you had a human assistant, they'd be able to discern some of these things.
+
+40
+00:00:00.000 --> 00:00:01.000
+My opinion on proactive AI will very likely change in 2027. This is one of those ways where the companies are going to try to convince us that this is an amazing new, or really close to AGI, you can replace your virtual assistant or your office manager. But it's really, instead of having to write the prompt yourself to, hey, go look at my inbox, or having to write the scheduled skill yourself, these proactive AIs are just doing that part of it.
+
+41
+00:00:00.000 --> 00:00:01.000
+The thing I'm worried about that is because it's proactive and sycophantic, is it going to do something I don't want it to do? Like send an email on my behalf. It should know to never do that. But if there's ever a whiff of it, I'm just gonna stop using it altogether.
+
+42
+00:00:00.000 --> 00:00:01.000
+So that's what I'm thinking about for AI in 2027. I hope you enjoyed this episode. If you did, let me know what you think over at streamlinedfeedback.com.
+
+43
+00:00:00.000 --> 00:00:01.000
+That's it for this episode of The Streamlined Solopreneur. If you wanna get the cheat sheet for this episode and every episode and my YouTube videos, you can head over to streamlined.fm/cheatsheets. You'll get access to the entire database.
+
+44
+00:00:00.000 --> 00:00:01.000
+Thank you so much for listening. And until next time, I hope you find some space in your week.
