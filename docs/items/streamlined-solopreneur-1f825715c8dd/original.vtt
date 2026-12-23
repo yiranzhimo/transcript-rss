@@ -1,0 +1,286 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.000
+Hey, hey, welcome everybody to the Friday wrap-up for December 4th, 2026. Welcome back. I hope you had a good Thanksgiving break. Cyber Monday, Black Friday. If you are tuning in, let me know in the comments. Say hello. Let me know what Black Friday deal was your favorite. Let me know what you picked up that you are super excited about, if you picked up anything, right? I know that there's a lot of stuff happening on Black Friday, and you know, it's— we can tune out the noise sometimes, but it is also a good time to pick some stuff up, and I will share with you as I'm, uh, trying to do 2 things at once. I'm trying to walk and chew bubble gum at the same time.
+
+2
+00:00:00.000 --> 00:00:01.000
+Uh, I will share with you that my favorite deal was a subscription to the Musora app, uh, which is music lessons. One of my favorite YouTube channels is Drumeo. I'm a longtime Mediocre drummer. I'm a longtime mediocre drummer. I've generally played the same songs over and over again, and I've finally decided last year around this time, I decided that I wanted to— that I wanted to learn jazz and that I never really did anything with that. And so I went ahead and Uh, picked up this, the, the Drum Lessons app, and I'm really excited. I've been doing the daily exercises and it's been fun.
+
+3
+00:00:00.000 --> 00:00:01.000
+I've learned how to play, uh, I'll Be Watching You by Sting, which is a pretty easy song to play once you learn it, but one I never took the time to learn. Uh, so, uh, Rich, welcome, welcome. No Black Friday deals for me. Uh, you have, uh, saved a good amount of money. Then I reckon. So thanks for being here. Super stoked to see you. Okay, so let's get into it.
+
+4
+00:00:00.000 --> 00:00:01.000
+Looks like people are continuing to join. If you are watching on LinkedIn, as usual, my disclaimer is as such: I will do my best to find your comments and surface them. However, I do have a hard time finding Those comments. So if you, uh, if you are over on LinkedIn, uh, feel free to stay there. If you want to join the discussion, I would encourage you to join us over on YouTube, uh, where I will actually see the comments pop up on my screen. Uh, okay. So, uh, let's get into the discussion. Uh, so run of show, right? Run of show.
+
+5
+00:00:00.000 --> 00:00:01.000
+Uh, I vibe coded an app over, uh, Black Friday, on Black Friday. Uh, and I'm, I'm thinking about if it's, uh, an incredible distraction or not. So we'll talk about that. We'll get to the recommendations and then I'll talk about a way to, uh, help your systems and save you time. And that's this book highlights skill that I have in Claude now. But let's start. With the main topic, is my Vibe Coded app a distraction? So over Thanksgiving weekend, I decided to finally do something that I have wanted to do for a while, and that it is, it is Vibe Code, a replacement for Highball, which is this great but very outdated cocktail recipe app. It's made by the guys at Studio Neat.
+
+6
+00:00:00.000 --> 00:00:01.000
+They make the Mark 1, which is my absolute favorite pen. It is the super clicky pen. So I love that pen. I love the work they do. They, they made some cocktail apparatus, and I think the app was a way to promote that stuff. Right. And so it was a simple app. It hasn't, as far as I can tell, It has not been updated in a— I guess I can actually look it up, but it hasn't been updated in a while.
+
+7
+00:00:00.000 --> 00:00:01.000
+And with the iPhone Duo, I'm going to assume because they don't make cocktail stuff, I assume that it's not going to get updated. So yeah, I can, I can look this up really quick. This is the stuff that you get on the livestream that you don't get anywhere else. Let's see, category. Let's— what's new? Yeah. So it has— Good Lord. It has not been updated since October 2018. So I'm going to go out on a limb and say that it's not going to get updated again.
+
+8
+00:00:00.000 --> 00:00:01.000
+There are a few bugs that I noticed with it that were really annoying, but I dealt with it 'cause it looks nice and it was really, really fun to use either way. And, but now, but now I, it just looks terrible on the iPhone Duo, which is my phone. And The other thing is that there was— okay, so I don't know. I don't know, like when iCloud sync became a thing, but it seems like, like looking at this log, right, of the— they released a major of like they released a bunch of stuff In 2015. 10 days later, they added some new things, and then their last non-bug fix update was December 2015. So over 10 years since the last feature. 2017, they added support for the iPhone X. But since then it was minor bug changes.
+
+9
+00:00:00.000 --> 00:00:01.000
+So I actually don't know if, uh, if, uh, like iCloud sync existed when they released the app, but when I started from scratch with the iPhone Duo, I lost all of my recipes, which was a huge bummer. Uh, and so I figured if I was going to be starting from scratch anyway, I might as well make the app that I want, right? And so I decided to go to Fable 5.2 in Claude to create a spec. This is— so as a quick aside, actually, I have downgraded from Claude Max to Claude Pro, and I'm very curious to see what the effects are going to be. I was away at my parents for most of this week, and so I was not doing a whole lot of stuff with Claude. And I have 3 free limit resets between now and December 15th. I also had $100 of overage credits, and I'm pretty sure I lost that because I downgraded, which is dumb. That doesn't mean it's free. It means whatever.
+
+10
+00:00:00.000 --> 00:00:01.000
+So whatever. Uh, I have a sneaking suspicion that aside from a few select weeks where I've, I've done heavy app development, where I've told the AI to do heavy app development, I don't think I'm gonna come up against my limits. But we'll see. This is, if I need to, I'll, I'll upgrade again. But, uh, I'm mentioning that because I don't think I have access to, to the latest frontier models anymore. But I chose Fable 5.2 because from what I understand, it's very good at the planning and spec building stuff. And so I wanted to build the spec in a good way. And so went to Fable 5.2, created the spec.
+
+11
+00:00:00.000 --> 00:00:01.000
+I told it that I wanted to have near feature parity with Highball. The only thing that got excluded was Highball lets you kind of put together a graphic. And so you choose the type of glass and the color of the liquid, and if you want the type of ice you want in it and the garnish. So it's really, it's a beautiful app, right? Uh, and that was just like too much for me. I was going for more function over form, and I wasn't about to like do a whole bunch of AI-generated graphics. for that. Um, but I also— so near feature parity, everything else I wanted from Highball. But I also wanted several crucial features missing from Highball, which is importing from text, a photo, or a website.
+
+12
+00:00:00.000 --> 00:00:01.000
+Now, they say that you can import from the clipboard. I never got that working. And again, like 2015, even generously 2017, was like a whole different world in iOS. And so maybe the way they coded it in 2017, it worked and it just doesn't work anymore, right? It doesn't ask for the proper permissions or whatever. So I never got any of that working. So I wanted importing, exporting to Markdown so that I wouldn't lose my cocktails again, and easy sharing. Because that's the other thing, I would try to share recipes And it seemed like you needed Highball. Like the sharing didn't work as well as I thought it would.
+
+13
+00:00:00.000 --> 00:00:01.000
+And so I would just end up taking a screenshot and sending it. And so I wanted to easily share recipes. Naturally, it also had to look good on the iPhone Duo. And so once I had the spec, I reviewed everything. It broke everything up into phases, which was fantastic. I fired up— maybe I broke it up into phases now that I'm thinking about it. about it. MVP, the things I want next, and then the most nice to have, which is not in there yet.
+
+14
+00:00:00.000 --> 00:00:01.000
+I can tell you what it is in a minute. But once I had the spec, I fired up Xcode with the Claude coding agent and I had it go to work. The reason that I like using Xcode with the Claude coding agent is because Xcode is made by Apple. And so there's probably like some extra harnessing I'm gonna say going on. with the coding agent. I don't know that for sure. That is my guess. Maybe it's just a story I tell myself, but I feel more comfortable using the agent inside of Xcode.
+
+15
+00:00:00.000 --> 00:00:01.000
+So as opposed to like having Claude Code control Xcode externally, and you know, I'm happy to be told I'm wrong on that, but that's how I feel most comfortable. Okay, so over the course of several hours, I started this Black Friday morning, because after Thanksgiving I start thinking about my eggnog. I like to make eggnog and age it for at least 2 to 3 weeks. It looks like since we were away, it's probably— I guess it could be if we drink it on Christmas Day, I can make it today and it'll be 3 weeks. But so I went to reference it because my wife was going to the store, uh, and it was gone. And so I was like, all right, fine, I'm gonna make this app. Uh, and so over the course of several hours, it built the first 2 phases. So it built the basic functionality inside the app, which was like display a recipe, add recipes, allow you to create multiple batches of the recipes, convert to milliliters or ounces depending on what you want, have various measurements, add notes, add a source, all of that stuff, right?
+
+16
+00:00:00.000 --> 00:00:01.000
+There was also like a weird character limit in Highball that you— that I don't have in my app, right? Or maybe I do, but it's a lot bigger and I haven't run into it. So it built that. And then phase 2 was Import, export, share sheet, right? So like the new features that I wanted, get feature parity and then add the new features. Phase 3 is ambitious and I probably will not try to build it for a little bit, but phase 3 is either take a picture of your liquor cabinet or import a bunch of ingredients and then find cocktails you can make with those. And the reason I'm nervous about that is because it's probably going to require some sort of AI nonsense. I would probably want to use the on-device model. And I, I would need to know a lot about cocktails. And so I want to get this into the hands of— I have like a shout out to the Bourbon Cabin.
+
+17
+00:00:00.000 --> 00:00:01.000
+They know a lot about bourbon. And so I have a few friends and folks that could probably test this, but that's like a phase 3 thing. Anyway, what I would do is I would tell it to do something, it would do its thing. Like at one point it worked for like 50, 5-0 minutes. So I would go off and like watch Home Alone with my kids or whatever we did that day. And then I would come back, do some light testing, repeat. And by the time we went to my father-in-law's house later that day, I actually had an app on my phone where I was able to import stuff. And it's called On the House, which I'm so mad that Claude came up with.
+
+18
+00:00:00.000 --> 00:00:01.000
+I was like, hey, let's like help me come up with a name for this. My last name means good house. And it was like, what about On the House? And I'm like, God, I hate that. I didn't think of that myself. Um, so it was cool, but I was faced with this question. Uh, was this an incredible distraction or was it worth doing? Right? Because on the one hand, it's like, if I'm going to use time and tokens to create something, should I use it to further my business or should I have just shut off for the day and spend the entire time with my family? Granted, my kids had their like screen time during the day and played games. Like we really try hard to not, like, you know, we're not their toys. And so we encourage them to play by themselves a lot because otherwise we wouldn't get anything done right.
+
+19
+00:00:00.000 --> 00:00:01.000
+And so, you know, could I have done that free of distraction? On the other hand, I like mixing cocktails, especially in the winter. I don't know, like the, like the winter and the summer are are just like fun times for me to try new things. I make a great whiskey sour. A lot of my recipes come from Peter Sutterman. Shout out Cocktails with Sutterman. But like, I like doing that. It's a fun hobby for me. I like trying new drinks.
+
+20
+00:00:00.000 --> 00:00:01.000
+And having a frictionless app makes the hobby more enjoyable, right? An app where I don't have to fight or spend too much time importing recipes for me to use. Um, and so I'm in the latter camp, right? This was not a distraction for me. It was a way to further my hobby. And like I said, the day after Thanksgiving is basically like a gluttony day for us. We're in our pajamas, we watch too much TV and movies and play games. Uh, so the app didn't take any time away from my family, right? But also having hobbies is so Important. They help our brains shut off from work. And like, okay, I'm using AI to make an app, which kind of feels like work, but it's like I'm flexing a different part of my brain cause now I'm thinking, okay, how do I make cocktails? How do I like— like, how do I like getting recipes? What, what are the use cases in which I will use this app? Right.
+
+21
+00:00:00.000 --> 00:00:01.000
+So it helps our brain shut off from work. It gives us something that we do for pure enjoyment, and it allows us to look at problems differently. If, you know, using, like designing my own app that I'm primarily gonna use in the kitchen next to my bar is gonna be different from designing a productivity app that I'm mostly going to use out in the world or on my computer. Right. So we get this different perspective from not being in the same work silo all the time. So I think it's perfectly fine to build an app to support my hobby. I'd love to know your thoughts, uh, if you're tuning in, like, is building, is vibe coding an app for your hobby a waste of time? Should you be focused on work or is it something that's probably okay to do? Right.
+
+22
+00:00:00.000 --> 00:00:01.000
+Um, but the other question, right, and this is like something I'm thinking about a lot as an entrepreneur, I am faced with this question. Can I release this app and make money? Now the thing I'm doing for pure enjoyment becomes a job. And I have thought about this, right? Like, oh, this is a cool app. The other ones I looked at were more than I'd like to pay. And I thought, oh, I could— this is nice looking. I can release it. Rich says here, I'm constantly going to Claude or ChatGPT and asking for recipe recommendations. I have these 3 to 4 things.
+
+23
+00:00:00.000 --> 00:00:01.000
+What can I make? I've done that too, right? Usually what I will do is search Peter Sutterman's blog, Cocktails with Sutterman. And if I don't find something that I like, I'll do that exact thing. And it's been okay. Um, but, uh, this is a great use case, right? For like, hey, or at the very least, like, hey, Claude, like, find me recipes for this, for this stuff. Um, and there's lots of, lots of apps that do that, but there are a lot of cocktail apps. So I don't, I don't know if this is going to be worth it. Um, this isn't my main business. The pricing model I've thought of is it's free to use and then maybe it's like a $5 or $10 one-time purchase to import, like for the import/export/share features, and it's a $10 to $15 one-time purchase for the AI, uh, or like the take a picture of my cabinet and show me what I can make.
+
+24
+00:00:00.000 --> 00:00:01.000
+If it's worth that, and if it's not constantly using my own tokens or whatever, right? That's why I'd want to use the on-device model. So I don't know. That seems like it's probably a business that I should not explore right now. Uh, I think the best case scenario is I release it for free just for the convenience of sharing it so I don't have to invite people to the test flight. Right. But I'm like, I'm kind of 50/50 on that right now. It has the danger of becoming becoming an actual distraction. I don't want to be an app developer.
+
+25
+00:00:00.000 --> 00:00:01.000
+I don't want to be a professional app developer. But it could also become a way to support my hobby, right? Like, you know, if the, if the app generates enough money for me to buy a couple of extra bottles for my bar, they'll last forever. I don't drink that much. So You know, I'm like 50/50 on it. What I, what I wouldn't want to do is have it become a, another Highball, right? Where I put all this effort into it and then I abandon it. And that's on— that's what happens, right? When you make an app that's not your main business. We see it all the time. We see it with Highball, right? There was this— I can't remember the name of it, but like 37signals had this amazing like whiteboarding app, like this planning app.
+
+26
+00:00:00.000 --> 00:00:01.000
+It was so perfect and they abandoned it because it didn't make them any money. And then the support got to be too much. So it's tough. Free— the free app market is tough. Maybe I will continue to be motivated because I'm actually using it. But if it becomes too annoying for me to want to support it for other people, then like, that's just— that's not fair to anybody. So that's what I'm thinking right now. If you want to try it, the test flight is available for Solo Ops— oh my gosh— Solo Ops Toolkit Pro members, uh, and If you're watching this livestream, I do have a special deal for you where you can get 25% off your first 6 months.
+
+27
+00:00:00.000 --> 00:00:01.000
+I was going to do 50% off your first 3 months, which is like shakes out to be the same. But ThriveCart is really weird. Like you can't run a coupon Uh, you can't run a coupon, uh, like a limited number of times. So, uh, so I will just drop the link in the chat here. Uh, it's at the link that I, I've dropped in the chat will automatically apply. The code is WRAPUP, all one word, all caps. Um, but if you wanna join, check out the app and check out the tool I'm gonna be talking about later. that is the place where you can do it.
+
+28
+00:00:00.000 --> 00:00:01.000
+I also quick want to give everybody, the founding members, a shout-out for Solo Ops Toolkit Pro. I wasn't sure how the membership was going to go. You can move on to the next. This is a recommendation. I recommend my awesome members. I wasn't sure how the launch was going to go. I've never really successfully launched a membership, and I've very rarely had successful Black Friday deal days. And the fact that, like, I had a goal in mind and then I had a stretch goal in mind and the stretch goal was met, and I'm really excited about that because it shows that people are interested in this.
+
+29
+00:00:00.000 --> 00:00:01.000
+And so I— this is going to be something I stick with. But I do want to give a shout out to the people who have taken a chance and have bought a plane ticket to a plane that's being built as it's taking off. So thank you, everybody. Shout out to the Solo Ops Toolkit Pro founding members. Really excited. So anyway. Okay. So Let's get into the recommendations.
+
+30
+00:00:00.000 --> 00:00:01.000
+Recommendation number 1 is this piece from— let's see, is this going to be the one I want to show? This piece. Oh, hold on. There we go. Had different branding up because I, you know, I make stuff for other people. And this is a little bit off-center. No, something's off-center here. No, I guess not. Okay.
+
+31
+00:00:00.000 --> 00:00:01.000
+Anyway, it doesn't matter. Lauren, welcome, welcome. I'm late. I'm going to need you start back over from the beginning. You can get the notes from another classmate if you'd like. Welcome. So, I mean, the question I'd love to hear from you, Lauren, I still need to listen to today's episode, but Based on your show, but according to the title, I'm gonna say, yeah, definitely spend the holidays in Disney. I spent 2 weeks, 2 weeks leading up to Christmas in Disney after the launch of one of my books, and it was just delightful.
+
+32
+00:00:00.000 --> 00:00:01.000
+So the thing that I want to hear from you, thanks for joining, is Tell me your favorite Black Friday deal if you took advantage of any Black Friday deals. That was the prompt at the beginning. And oh, also, also members can get access to my, my cocktail app called On the House if you, if you want, if anybody wants it. All right. So today's recommended reading, Jensen Huang thinks AI alarmism Has gone too far. I'm recommending this specifically because it came out before Jensen Wong's terrible, awful, no good, very bad month. Right. He's having a real bad week in what's been a real bad month.
+
+33
+00:00:00.000 --> 00:00:01.000
+And I wanted to share this story, which I found via Late Night with Seth Meyers, because it kind of shows like there's a little bit of Monday morning quarterbacking on my part. But, you know, if you saw like his testimony in Congress, It sure sounds like he doesn't know a lot of things. And so I wanted to find this quote because it's just like, I mean, it's, it's got to be a straight up lie. Okay. Yeah. Here we go. So in it he says, You know, Ezra Klein teased this up by asking like about jobs, performance, like things that are going to matter if AI takes all of our jobs. And he goes on to say like, yeah, sure, there are going to be skills.
+
+34
+00:00:00.000 --> 00:00:01.000
+We'll discover new ones. My first confession, I actually don't know my address. Ezra says, I don't really believe that to be true. And then he says that he like he had to pump gas And they needed his zip code, and he doesn't know his zip code, and he doesn't know his telephone number. I forget these things. I can live with it, which is a really unhinged thing to say. So I'm like, I'm working on a bigger piece around this. Oh, hold on! I wanna.
+
+35
+00:00:00.000 --> 00:00:01.000
+Let's get to this. A huge wash for me. I was overwhelmingly unimpressed by most of the deals. That's a bummer. Also, like, a lot of the deals do kind of suck, right? It's like 10%. So yeah, that stinks. I shared that I got a subscription to Drumeo, the Musora app, too, because I want to— I've never like properly learned how to play the drums. And theirs was like, I think it's like $297 a year, and it was $197 a year.
+
+36
+00:00:00.000 --> 00:00:01.000
+So that's an appreciable discount, and I'm really excited about it. So that, that stinks though. I did, I did see the Roosevelt sale, and there was one at like 60% off that I was gonna get, but it wasn't— they only had like extra small, and I could probably squeeze into like one size below mine, but extra small ain't gonna do it. Yes, that's a bummer. That's fine. I'm sure the next round of deals is coming like tomorrow, so maybe it'll be better. Okay, so I'm working on a bigger piece around this, but like, are we really supposed to believe that the guy who's, uh, the entire global economy hinges on apparently doesn't know his own zip code? Like, like, am I supposed to believe that like any decision this guy makes can ruin the global economy? And if it's like, Jensen, we need your zip code now to save the global economy, he's going to be like, shoot. I don't want to curse on stream.
+
+37
+00:00:00.000 --> 00:00:01.000
+I don't know my zip code. My one weakness. I don't know where I live. So, you know, he's either extraordinarily stupid, which probably isn't the case. He's really out of touch and thinks that this story is somehow relatable to other people. Or he's incredibly disingenuous. And it's probably that. I mean, after this week, it kind of seems like all 3.
+
+38
+00:00:00.000 --> 00:00:01.000
+So, you know, I'm— I wanted to recommend this story because, like, not knowing basic facts like where you live should not be a casualty of AI. And the previous and once again CEO of Nvidia, the company power a lot of AI tech, thinks it's perfectly okay to not know your zip code. And if you are disgustingly wealthy— I'm not. But if you are like a billionaire, let me know if I am wrong. Maybe no billionaire knows their zip code. So, okay, this feels like the argument I've had with multiple people about younger generations not learning how to, how to address envelopes. Yeah, this is crazy, right? Like, I have some druthers about sending my kids to Catholic school, but they are learning how to write in cursive and they are learning how to write addresses and they are being forced to. And I don't know, maybe this is true in public schools too.
+
+39
+00:00:00.000 --> 00:00:01.000
+Like, this is— it's actually unfair of me to characterize public schools as this because I don't know for sure. I've only heard. And, you know, you probably hear like the worst of the worst from the one school that's doing it. But like, I heard that like kids aren't learning cursive anymore. So that wasn't a fair characterization. But I can tell you that at least at my kids' school, I am happy that they are learning cursive. They're learning how to address envelopes. They are being forced to memorize our phone numbers, like their parents' phone numbers.
+
+40
+00:00:00.000 --> 00:00:01.000
+So yeah, so this is like— and like, this is even one step further, right? Like, maybe nobody writes letters anymore. And that's insanely sad because you should still know how to address an envelope. But like, not even knowing, like what Jensen Huang has said here. Is that my 9-year-old knows more about her location than he does, which is crazy. Maybe she should be the CEO of Nvidia. She's not going to have an affair with a Chinese— a potential Chinese spy, right? I hope so. Can confirm cursive is also out of many school curriculums. And as a big handwriting girly, that makes me crazy.
+
+41
+00:00:00.000 --> 00:00:01.000
+I wish I still had some of my notebooks where I doodled a lot. I wouldn't say I'm a big handwriting girly, but I definitely love a good doodle. And I think writing cursive, even though I barely write in cursive, Um, is that true? I'm gonna look at my journal. Oh, you know what? My journal is in cursive. Uh, let me find something that's not really embarrassing. Um, my journal is like a good mix of cursive and print, actually. Uh, yeah, so here we go. I'll do like this.
+
+42
+00:00:00.000 --> 00:00:01.000
+Can I do the— oh, I— there you go. Uh, sorry, don't know what happened. Oh, I probably hit the wrong button on my Stream Deck. Uh, okay, so can we do like this? Yeah, there we go. It's Halloween. Aaron is working. Yesterday was busy and weird. And it's like a good mix of cursive and Not cursive print, if you will.
+
+43
+00:00:00.000 --> 00:00:01.000
+So yeah, so like I think these skills, at the very least, having this sort of like tactile analog skill works a different part of your brain than just typing all the time, right? Like studies have shown that like handwritten notes means it sticks more. And that reading a physical book, like reading something printed, gets processed by your brain differently than reading something on the screen. Right. I'm like secondhand citing these sources, so I will try to find them and send them out at some point. But I believe it. Like, Certainly audiobooks. I barely remember. Like, I consume audiobooks primarily that are fiction, because once it's consumed, like, it's not really something I need as a long-lasting thing.
+
+44
+00:00:00.000 --> 00:00:01.000
+Um, reading on the Kindle or on a screen, maybe. I'm having a hard time remembering the last book I read on the Kindle. Was it The Blue Ocean Strategy or whatever? I didn't like that book. So anyway, so yeah, so I believe that. So like, I mean, either way, like, I feel like it's a helpful skill to have. Let's see. Oh, my handwriting has evolved terribly over the years. I can't even read it 5 minutes after I write it.
+
+45
+00:00:00.000 --> 00:00:01.000
+Sometimes true for me as well. Lauren pointing out this is a great strategy to keep your notes secret. Absolutely. I can't read them and nobody can read them. It's a really good strategy for keeping your notes secret. And then I think because I'm trying to write as fast as I can type. Yeah, this is, this is accurate, right? I start off Uh, my handwriting when I first start writing with a pen and paper usually starts off pretty good, and then by the end it gets like— I'm like sundowning as far as my handwriting goes. Um, sorry if that's like insensitive.
+
+46
+00:00:00.000 --> 00:00:01.000
+Um, but like I get progressively worse the longer I write, right? Um, so, uh, absolutely true for me. By the end it really is just like scribbles, and I'm like, I don't even know. I kind of know what I'm saying based on context here. So anyway, I wanted to point out this story because it just drove me crazy. Like, this guy who apparently doesn't know anything, doesn't know his zip code and is fine with it. And like, it just kind of shows how, how epic of a liar he really is. And this is another one of those situations where, like, a tech guy is being treated like a hero. Uh, uh, man.
+
+47
+00:00:00.000 --> 00:00:01.000
+Well, I'm, I'm glad that you found it funny. Um, my wife's a nurse, and so I'm very familiar with that, this phenomena. Um, so I'm— well, and I'm sorry that you're going through it too. Like, it sucks. But yeah, I've heard stories from my wife about, about it. So, so, so, I mean, we've seen— so Jensen Huang is just like the new hero worship tech guy, right? Just like Steve Jobs was and Elon Musk was, right? Like, I've disliked Elon Musk since like 2015. I'm like, anytime someone starts treating a CEO like a god, I'm like, there's something wrong with this guy. Like, people need to stop worshiping this guy as a hero.
+
+48
+00:00:00.000 --> 00:00:01.000
+And like, generally it's turned out to be true. I think people would argue that I'm wrong about Steve Jobs, but Steve Jobs was not really a nice guy. He built a good company. He was very good at Apple, but he was like, he kind of seemed like a D-bag, right? And like, you can, you can say like, oh man, like he was really good at this one thing without worshiping him like he's some sort of god. SpaceX is doing cool stuff, right? Like Elon Musk is really smart in this one thing. His problem is that he thinks he's super smart in everything. And that he thinks he's human. So anyway, I don't know.
+
+49
+00:00:00.000 --> 00:00:01.000
+I don't care for Jensen Huang. I don't think that's a controversial statement today, but it could have been a couple of months ago. Okay, let's get on to something fun instead of all this stuff. So My recommendation for— let's see if I can get a better still of this. My recommendation this week is the Goo Goo Dolls performance on Thanksgiving at the halftime show at Highmark Stadium in Buffalo. And the reason that I have chosen this is because one of my favorite concert videos Is the Goo Goo Dolls playing Iris in the pouring rain in Buffalo on the 4th of July? And I think it's 2004. That's what I wrote in my newsletter. And I, I'm pretty sure that is the case.
+
+50
+00:00:00.000 --> 00:00:01.000
+And cackled CEOs can be nice, pleasant. Yeah, right. Okay. This is a— this is really good, right? Warren Buffett. Warren Buffett has the receipts to be respected, right? He— I mean, like, he, you know, he made that philanthropy pledge. He was— it seemed like a genuinely nice guy. I've never met him, but he seemed like a genuinely nice guy. As far as I know, he wasn't riddled with scandals about national security.
+
+51
+00:00:00.000 --> 00:00:01.000
+And I know for a fact that Each of his kids has like a— I'm not going to use the proper, like, financial terms, but like a trust or something like that to run a basically nonprofit to solve some big problem. And one that I know about is like sourcing better food for schoolchildren where they basically own the entire supply chain. And like, that's just Warren Buffett's money is going towards that. And $25 million of Jensen Huang's money went to the ballroom, but it actually went to getting him his job back. Right. So like, you know, I know like Bill Gates is probably not considered one of the best guys anymore, but he's done a lot of good with his money. Right. And Warren Buffett seemed to stay out of that.
+
+52
+00:00:00.000 --> 00:00:01.000
+There are definitely like really good— there are really good CEOs. I don't think I feel good about putting Bill Gates in the same breath as Warren Buffett right now. But Warren Buffett, Rich, great example. So yeah, absolutely. Okay, so recommended something fun. The thing about the Goo Goo Dolls Fourth of July performance is that they had shut the equipment off. They had shut the equipment off because it was raining too hard, and. Oh yeah, there we go.
+
+53
+00:00:00.000 --> 00:00:01.000
+2004. Um, it was pouring and, and all these people were standing in the rain and he was like, hey, turn my guitar on, like, turn it back on. He starts playing Iris and it's just like, it just looked super epic. Uh, and like, I just, I know that if I was there, it would be like a forever memory for me. Um, like that feeling. Awesome. Um, and so the Goo Goo Dolls got booked for Thanksgiving. I don't, I don't know why there were so many like halftime shows for Thanksgiving.
+
+54
+00:00:00.000 --> 00:00:01.000
+Every Thanksgiving game had a halftime show. There was like U2, uh, there was Wu-Tang, right? Yeah, it was Wu-Tang, uh, the Goo Goo Dolls. So like, I, I don't know. Why? I guess it adds to the pomp and circumstance. They're trying to— NFL's trying to own all of Thanksgiving week. But this was awesome because it was pouring rain again and they played IRIS again. And so like, you can't really plan that, right? It's not like they looked at the forecast and were like, hey, Goo Goo Dolls, are you guys available next week? I think we can make some magic happen. So I think that's just super cool, super fun to see.
+
+55
+00:00:00.000 --> 00:00:01.000
+And I enjoyed watching it live. I was like, I can't— the only bummer, the only bummer is that they were, they were interviewing Mike, the man, Tomlin, Mike Tomlin. About Aaron Rodgers, and I'm like, man, I can't like even pretend to care about this. And I'm a little annoyed that I'm missing the Goo Goo Dolls. I'm a little annoyed I'm missing the Goo Goo Dolls to get Mike Tomlin's take on how stupid Aaron Rodgers is, or not stupid. I wasn't paying attention, but but we did catch that, and I was like, oh my god, they're doing again. Prince's Purple Rain performance at the Super Bowl in Miami was a good one too. That's awesome.
+
+56
+00:00:00.000 --> 00:00:01.000
+As a Swiftie, let me bring this one up. As a Swiftie who's been lucky enough to see Taylor live at a Rain show, truly insane and epic experience. Also, yes. Is it Reznick? Johnny Reznick. Johnny Reznick on stage at MSG to sing Iris. Awesome. So awesome. I love that.
+
+57
+00:00:00.000 --> 00:00:01.000
+I love that Taylor Swift like brings on like local. I don't know. I don't know if Goo Goo Dolls are local to New York, but they do the local act thing, which is super cool. So yeah, I was just super excited to see that. It was so fun. And like as a music nerd and a pop culture nerd, I appreciated the the. The balance or whatever, right? Like the bookending. I don't know if it's bookending, but I liked the, you know, like George Lucas says, it's like poetry. It rhymes. So that was super fun. Recommend it. The show, that show was generally good. I don't know.
+
+58
+00:00:00.000 --> 00:00:01.000
+The U2 one was kind of weird. Wu-Tang was good. I don't, there was like, I think another one with a country singer and Post Malone that I didn't really watch. I think that was Eagles-Cowboys. Um, but I, I enjoyed the Goo Goo Dolls one. Um, okay, so let's go. Let's move on to something to help your systems. I think they're from Buffalo. That makes a lot of sense. Oh my gosh, why is this so big? Um, uh, that makes a lot of sense, um, that they would get booked in Buffalo too. Very smart. Cool. Thanks for that, Lauren. I appreciate it.
+
+59
+00:00:00.000 --> 00:00:01.000
+There's also a really good video, like before they went big playing Name, and like I think it was like on MTV, and they're like this band is going to be huge. Just you wait, and then they like got huge. So that's also fun. I didn't realize I was such a Goo Goo Dolls fan.
+
+60
+00:00:00.000 --> 00:00:01.000
+Though I did see them in Scranton. Okay, anyway, something to help your systems. I have been reading a lot of physical books, and I was listening to this great episode of Focused with my friend Liz Kovart. She was on it, and she's a historian, and she was talking about her systems for highlighting and taking notes in physical books and things like that. And she's usually reading A couple at a time, a skill I'm like a little envious of. I can basically read one book at a time, and it has to be in the morning because I'm like falling asleep at night. And so hearing her process, which I think is linked in the description for for this live stream, hearing her process got me thinking more about mine. If you've been following me for a long time, you'll know that.
+
+61
+00:00:00.000 --> 00:00:01.000
+I kind of like disavowed highlights because I wasn't using them right. I would highlight something and it would go into the ether and then I would never read it again. And so last year, for a while, I was experimenting with reading a chapter and then summarizing that chapter and that going into my notes so that I then had like a general idea of how I felt about the book. And like mentioned my takeaways. But I've, you know, I've got the physical books now. I'm highlighting, I'm writing notes in the margins. I'm doing like more research-based projects and reading. I'm like, I'm working on a new book around conscientious, practical AI usage with like philosophy and liberal arts and like critical thinking.
+I'm really jazzed about it. But as a result, like, I'm reading a few more books about AI than I normally would. I am reading philosophers I should have read a long time ago, like Aristotle, but also like Heidegger. And so I'm doing more research-based reading. And so capturing highlights is, is now very important to me and capturing on the Kindle or even good links, right? If I read an article like that's easy enough, right? Like the highlights go somewhere and then I can take them and put them somewhere else. But physical books, for the first 3 quarters of this year, if I was highlighting in a physical book, I would then go back through and type the notes or dictate the notes into Obsidian. And that was very painstaking. It took a lot of time.
+
+62
+00:00:00.000 --> 00:00:01.000
+And so now I have a much better way thanks to Claude. I use a page scanning app called Scanner Pro. It's an iOS app that is freemium, but I haven't run up against the premium part yet. And even if I do, like, the built-in iOS camera is really good for this anyway. I just like Scanner Pro because it creates like a nice little PDF. Like you can scan a bunch of pages and then upload them all as one packet. And so, uh, I scan my highlights. I try to only capture that part of the book, right? Because I'm, I'm cognizant of the fact— A new book, you say? Yes, Lauren, we should talk.
+
+63
+00:00:00.000 --> 00:00:01.000
+Um, I've got like 2 book ideas now and I, I really need to pick one. To write, and and one is going to take far less time, and the other is is probably going to be more fulfilling and have more mass appeal. But yes, I am now working on two books. We should chitchat soon. So so oh, I'm like cognizant of the fact that I'm uploading an author's work to a large language model. And with Ethan Moloch's book, he straight up says in the book he doesn't care. Like, yeah, it's good that my book is being like trained, like is being used to train AI. And I'm like, you and I feel very different about AI.
+
+64
+00:00:00.000 --> 00:00:01.000
+Like, you should get credit and a royalty for that. Whatever. Different discussion. So I felt less bad about that. But like with other books, including the one I'm reading now, The Reverse Centaur's Guide, uh, to Life After AI. Um, you know, I, I, I, I don't want to upload more than I need to. And so what I'm doing is I'm taking a picture of the, the pages or the parts of the pages. I'm trying to include the page number cuz I want that in the note as well as the chapter number and title so that my skill can look through the PDF.
+
+65
+00:00:00.000 --> 00:00:01.000
+Create a note per chapter, have the highlight with the page number, and then grab any margin notes. And my goodness, it is— it works so well. It took some tweaking. Like, at one point, if I had a margin note with no highlight, it would just have like a contextless note. And I'm like, I still want to know what this was in reference to, so can you like— do that and it fixed it. It does it really well. Um, and so I actually did generalize this and turn it into a plugin, uh, which again, members of, uh, Solo Ops Toolkit Pro can get. Um, but, uh, I've been testing it.
+
+66
+00:00:00.000 --> 00:00:01.000
+Uh, I'll be talking about exact, like the exact inner workings, uh, with the members. But I really like this. Uh, it does a very good job. I'm super psyched about it. So that is the something to help your systems. The way you can think about it, right, is how do you read your books? How do you highlight? Like, how do you store highlights? Is there a way for you to make that process easier? Is there a way for you to make that process easier? So that is it for the Friday wrap-up, right? Oh my gosh. Did I— I didn't— I didn't know. Oh yeah, I didn't even update this call to action.
+
+67
+00:00:00.000 --> 00:00:01.000
+And you know what? I'm not going to. I'm just gonna go right over to this screen. I think it's probably the one I want. Yeah. So soon there's going to be a cheat sheet for— actually, there's not gonna be a cheat sheet for this episode because there's a whole full, whole written newsletter for this episode. There are lots of one-page cheat sheets for all of my videos and the things I'm doing. So if you are not already on the mailing list, you can head over to streamlined.fm/cheatsheets and you will get access to the entire cheat sheet library. You will get notified when new ones come out and you will get these Friday wrap-up newsletters delivered a couple of hours before the livestream so you can read the text, come with your comments.
+
+68
+00:00:00.000 --> 00:00:01.000
+Uh, that's all over at streamlined.fm/cheatsheets. Uh, and finally, if you do want access to the resources and more, uh, you can head over to, uh, streamlined.fm/pro. Actually, you know what? I'm just going to put a direct link in the chat. Um, if you sign up for Solo Ops Toolkit Pro, Uh, you can get access to everything I mentioned today, as well as lots of toys and goodies. Um, a system of the month. So we'll take something like my book highlighting skill and turn that into a system for maybe better reading, note-taking, or PKM. Uh, tool verdict and vault. I will look at a tool and review it and give you the good and the bad and tell you if it's worth Looking at saving you trial and error.
+
+69
+00:00:00.000 --> 00:00:01.000
+Solo Ops Behind the Scenes. This is where my review of my cocktail app is going to go, right? So I'll kind of show you the exact spec and how it all came together and live monthly group calls, monthly accountability calls to see how things are going with you and how I can best support you as well as any questions you have. So that's what you get in Solo Ops Toolkit Pro. You can get 25% off your first 6 months. Actually, it will be slightly better if you use it on the annual plan. So secret discount thing I messed up. I did 25% instead of just like a fixed price. So actually, if you apply that to the annual plan, you're getting a little bit better than 25%, I think, probably. Let's see. 25% off annual. 360 minus 25%. I'm really good at typing. Uh, that was stupid. Um, so, so you still are getting 25%. That was dumb. Uh, but you're getting more than I intended, is what I'm saying.
+
+70
+00:00:00.000 --> 00:00:01.000
+Um, okay, so that is it for the Friday wrap-up for December 4th, 2026. Uh, thank you all for being here. Shout out to Rich and Lauren. In the chat, thank you for being so active and adding your two cents. I appreciate it.
+
+71
+00:00:00.000 --> 00:00:01.000
+And until next time, I hope you find some space in your weekend.
