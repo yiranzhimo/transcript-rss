@@ -1,0 +1,178 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.000
+Hey everybody, I couldn't find my turn-the-music-off button, uh, which has to do with the recommendation for today. Uh, welcome, welcome to the Friday wrap-up. I hope you're all doing well. It is, uh, December 11th, which is Uh, close enough to Christmas that I think we should add a little Christmas spirit. So let's, uh, there we go. The lights should now be moving. Uh, maybe they're moving really slowly, though, so I'll double-check, you know, the— this light over here should turn red at some point. But there we go. Fantastic. Uh, though this, this is not enough. I think we need to add something else. Uh, yeah, there we go. A little whimsy for today.
+
+2
+00:00:00.000 --> 00:00:01.000
+Uh, welcome, thanks for joining the live stream here on the Friday Wrap-Up. If you are joining, say hello. Lauren, happy Friday to you as well. I feel like I've spent all day with you because I was, um, listening to your episode— well, I was watching, I guess I was watching and listening, um, of, uh, if the annual pass is worth it. So Happy Friday to you as well.
+
+3
+00:00:00.000 --> 00:00:01.000
+Thanks, everybody, for being here. Super psyched. This is, this is actually the penultimate livestream for me of the year. Next week will be the last one because December 18th is the last day I'm in the office, and then I'm taking 16 days off or so for, for Christmas break because even though— My pleasure. Because even though my kids don't have a full 2 weeks off this year, that doesn't mean that I shouldn't have a full 2 weeks off this year. So, uh, oh man, I am utterly unprepared. Well, I'm not utterly unprepared, but I was not as prepared as I thought I was. Uh, I was too busy adding the Christmas whimsy.
+
+4
+00:00:00.000 --> 00:00:01.000
+Um, okay, so run of show today. Uh, we are going to talk about how I failed spectacularly in trying to downgrade from Claude Max to Claude Pro. Rich, thanks for being here. Stoked that you could make it. Uh, the gang's all here. Uh, anybody else tuning in? Oh, I guess I should double-check, uh, LinkedIn, as I oft forget to do.
+
+5
+00:00:00.000 --> 00:00:01.000
+If you are watching on LinkedIn, I will try to check the comments as they come in, but LinkedIn does not make surfacing the comments super easy unless something has changed. But so if you can head over to YouTube, that would be delightful. But I do have LinkedIn up. I just I'm not confident in if it will actually show up for me. So if your comments will show up for me, I should say. So, okay, run of show. I failed spectacularly, spoiler alert, on trying to downgrade from Cloud Max to Cloud Pro. We're gonna talk about that.
+
+6
+00:00:00.000 --> 00:00:01.000
+We'll get into the recommendations and then we will talk about this system I built to produce 12 videos in 3 hours. But let's get on to the main event, which is I tried downgrading Claude. I'm, you know, the end of the year for me is always a time where I look at all the stuff I have spent money on, all the subscriptions and generally my systems and processes. One of the reasons I like taking off 2 weeks at the end of the year is it is— I mean, it's slow for everybody. But, um, you know, it's, it's a good time to kind of look at, uh, your year in review and plan for the next year. And that will also like spill into January for me because I'm going to— I've been going to Podfest the last few years. And so it's like I get back from Christmas break and then I'm pretty much immediately traveling, uh, to Orlando for a conference slash Disney World. So it's always hectic, but I like to kind of start that process in January or in December.
+
+7
+00:00:00.000 --> 00:00:01.000
+And I thought, hey, I'm going to be out of the office for half of the month. I will not be using my Claude account as much as I usually use it. And on Claude Max, I rarely ever get to like 33 or 30% of my weekly usage. So I thought, I mean, law of averages tells me that I should be able to do this, right? And so I downgraded and one day into, one working day into the downgrade, right? 'Cause I think the downgrade happened over the weekend. Or like while I was traveling, but like my first full day back in the office and it just like failed spectacularly. I hit my 5-hour limit so many times and I had like a couple of resets and I actually used one because what happened was if I was just, I don't know, if I was just using it for like my normal usage, maybe I wouldn't have run into this issue. But I also upgraded ChatCut so that I could export 4K video and work on concurrent projects because I have a lot of videos, especially now that I'm producing. And Pro does not work for me for that.
+
+8
+00:00:00.000 --> 00:00:01.000
+I recorded 2 podcast episodes, so those are about 20 minutes, loaded them into ChatCut. And then just to try to save tokens, I used Opus 4.8. Now I want to give a shout out to a newsletter subscriber, Damien Schurz. Damien Schurz, I think is how he says it. If I'm, I'm trying to say it the right way. Um, he pointed out to me that, uh, he, man, he showed me some math here that, oh, can I just drag this onto the screen? I sure can. Hey, look at that. Opus 4.8 is actually more expensive than 5.5.
+
+9
+00:00:00.000 --> 00:00:01.000
+So I guess I was misguided, but it also did— so it was more expensive, but it also did a worse job. Now, I mean, he says, like, having said that, even with Opus 5.5, uh, I would have hit my limit, which is true. Like, I like barely got to, uh, one episode and, and I hit my limit. So I mean, this was not a 4.8 thing. I was just misguided in thinking that, uh, 4.8 would save me tokens. So Uh, I like using ChatCut. Maybe I'll switch over to screen sharing for a second. Uh, but I like using ChatCut for like a number of small things, right? So like, I'm not doing like artful editing.
+
+10
+00:00:00.000 --> 00:00:01.000
+It is just me, just like this. I've got most of my overlays in Ecamm. And so usually what I'm doing is cutting out mess-ups like that transcript-based editing that I would do in Gling or whatever. Anyway, and then something that ChatCut is good at is taking my brand kit and then generating like text overlays. So if I didn't pre-prepare— pre-prepare— if I didn't prepare overlays or I wanted an overlay based on something I was saying at that moment, ChatCut is really good at that. So maybe I'll just share my screen here and you can see kind of how I'm using ChatCut. Now, if you are a Solo Ops Toolkit Pro member, I do a full walkthrough of something later that I'm gonna talk about later where you get like a full peek at ChatCut. But let me share my screen here.
+
+11
+00:00:00.000 --> 00:00:01.000
+Decoration stayed. So what I'll usually do here is say like, this is a talking head video. I'm sure you cannot read this, but Talking head video, cut it down to, to make it clear and succinct. Remove ums and ahs. Remove mess-ups and tangents. And so that's usually the first bit. And then I will go through and watch the whole thing 'cause it invariably cuts out something I didn't want it to or kept something I wanted it to cut. But then I have it create these graphics.
+
+12
+00:00:00.000 --> 00:00:01.000
+And this is, I'll give you a sneak preview here. Of, um, next week's video, uh, where I saved nearly $2,000 vibe coding stuff. But this graphic was generated from ChatGPT. But the one I'm most excited about, let's see, uh, I almost put this on the thumbnail, so this is not like a trade secret I'm giving away, but I was really impressed with this. It generated this like receipt thing. This actually looks like it came from Canva because I was looking at receipt images on Canva and then it generated the graphics over it. So as I'm talking, it adds this stuff. And this was again, all done with ChatCut. Super impressive.
+
+13
+00:00:00.000 --> 00:00:01.000
+I wanna give a quick shout out to Jeff Sieh, who told me about C-I-E-H, not like the letter C, um, who, who told me about ChatCut. But like, this is super cool. No. And something I would not do, something an editor could do better, but like, I, I don't, I'm not paying an editor for anything right now. Uh, because most of my, my videos are just trying to teach stuff, right? So, um, which brings me to the next, uh, the next thing I want to talk about here with downgrading Claude. So first of all, this experiment failed spectacularly. I ended up upgrading back to, to Claude Max that afternoon because it was just like, it was, insurmountably bad that I couldn't, uh, that I couldn't edit 2 podcast episodes at the same time without hitting my limit.
+And so I upgraded again. So was it worth it? Absolutely. Um, something else I do is contract work for RSS.com, and I was working on a 12-video series for them And I had done about half of them over a couple of days, and I really wanted to get this over the finish line. And I had 6 more left plus the supercut. And because we— because I used ChatGPT to create like this sort of template for how all the videos should go, I just referenced that edit. And so every time I had the same prompts and this and insert this B-roll here because I walked through RSS.com's pricing and I only shot that once. Um, and add these graphics. I want consistency across all 12 videos.
+
+14
+00:00:00.000 --> 00:00:01.000
+And so I shot the 6 videos, I used ChatCut to edit all of them and create the supercut all in, um, like a little bit more than a morning, right? Because I had to go through when they were about It was probably like 3 finished hours that I did that day. Um, and like 4 finished hours overall if we count the supercut. So, and then created title cards for the supercut. Uh, just really good. So like, if paying $100 a month means that I could produce like multiple videos in a day without wanting to die from editing, um, Totally worth it to me, which then I guess brings me to another question that's that's on my mind this week, which is does using ChatCut break my rule of not using AI for craft? And this was a conversation I was having with Caleb Dempsey, like where is the line? And I don't I don't think I am breaking my rule. Uh, for a few reasons, right? And, and I would say the types— now, an editor might disagree with me, or maybe they don't. Like, maybe like that stuff is just so tedious for them. Um, the types of editing I'm doing are not art.
+
+15
+00:00:00.000 --> 00:00:01.000
+All of my craft comes from the pre-production and the recording, the scripting, the thinking about the flow of the story I'm trying to tell. Showing things I've actually done on screen, removing mess-ups and generating graphics based on my brand and the exact words I said. I don't, I don't consider that art. I would consider editing for message art, but I do that after. Like, I don't tell Chat cut. Look for like, look for like tell the story for me. I say like if I rephrase something, like if I say something twice or false start, remove that. And then I go through and I'm like, all right, this was a tangent.
+
+16
+00:00:00.000 --> 00:00:01.000
+I could cut this out or or whatever. Like this aside should stay right. That those kind of decisions I'm still making. Because that's part of the storytelling part of it and not like the tedium of looking for places where I messed up or clapped or something like that. And then the graph— like, I can't make graphics. And so like having a robot generate like branded graphics is fine by me because they're also not like pictures. Those aren't art. It's just those are words.
+
+17
+00:00:00.000 --> 00:00:01.000
+And like I will say, like the receipt That was close to art. I maybe, but that's not something I would have done, and I would not have been inclined to like pay an editor for that. That is just something I did because I thought, and if it did it poorly, I would have been like, all right, scrap the idea. Never mind. So in my estimation, like the way I see it, Claude ChatCut. is taking things off, like tasks off of my plate that would make the process slower and, and, and, uh, for me, and I would do it poorly. Um, now the other thing here is I fully recognize that a human editing my videos would make them a lot better, right? And if, if I was really investing in my YouTube channel and I had the funds to invest in my YouTube channel versus investing in other places right now, I know I would get better videos, but I also don't have this sort of like vision and/or direction for what I want my videos to be at this point. I've shifted a lot of things.
+
+18
+00:00:00.000 --> 00:00:01.000
+And so in 2027, maybe I will hire an editor because I will know what's really working for my YouTube channel and I will know the sort of direction I want these to go in. And I will want a human to actualize it for me. That's, that's my line of thinking there. But right now, like, I've always like taught like this where I talk at the camera, I share my screen, I cut out the mess-ups. And the fact that I have Ecamm and now ChatCut to add those lower thirds for me pluses what I was already doing. It's not something I was like paying a human to do. Like, When I— this is okay. Maybe I'm just trying to convince myself, right? But like when I had an editor, a video editor, his main job was take my slide deck and like insert them at points I was talking, which feels like crappy work, especially for my video editor who like also made independent films.
+
+19
+00:00:00.000 --> 00:00:01.000
+So it's like That's not the kind of work I'm inclined to pay a human being for anymore. Just like with my podcast, with my solo episodes, it is— I'm doing it right, like, because it's just me talking. And usually I— the first take is really close to the final take. When I do an interview, though, that's not livestreamed or that I want to polish for the podcast feed, I still send those to my editor because the leveling and lining things up and whatnot and like the cutting things for story, I would rather him do that. Like, that is not something that is worth— that is not something where my time is well spent because it takes me a long time and I hate it. So, you know, when I am— if and when I'm ready to level up the type of videos, right? Like, I think Justin Moore is probably a good example of this where He has an editor and the types of videos he makes are very like switch things really quick and add graphics. Like that's, that's not my vibe in my videos at least. And so I need to figure that out before I hire an editor.
+
+20
+00:00:00.000 --> 00:00:01.000
+And then finally, I do review the entire video and I make changes or, or sometimes undo the changes that the, the first pass large language model did. So when I wrote this in the newsletter, I like kind of cringed a little 'cause this is like, this is a very rote justification for using AI writ large. And that is like ChatCut actually lets me do more. And usually when people say that, they mean, oh, I can do a lot more stuff in my business, right? But for me, or the trick for everybody, is like, what is that more? And for me, I'm doing more of the important stuff. Like, I spent like 2 hours on my newsletter this morning. I was writing a bunch of stuff and reviewing it and looking for some good things. And I really enjoyed that time because I love writing. Maybe it was like an hour and a half, but like, I spent a while writing this and figuring out the right concept.
+
+21
+00:00:00.000 --> 00:00:01.000
+And I started writing one thing and I thought, I don't know. I don't know if I have enough here, but I put that as like a draft for later. So it's like writing, writing the newsletters, doing these live streams, showing up for my clients, and being able to take 16 days off at the end of the year because I hit all my deadlines. I'm fully confident that if I didn't have ChatCut to ship those 12, 13 videos for RSS.com, and then I have to do a few more next week, I, I'd be working through the end of the year, right? Or I'd be like, hey, I can't do this until January. But like, This is the big project that we want ready for the beginning of the year. So like AI has enabled me to do that and then take time off. And like I said, when I'm in a position to hire a video editor, when I think it'll bring much more value, right? It's not just gonna 1.5x my video, it'll like 10x my videos. I'll happily do it.
+
+22
+00:00:00.000 --> 00:00:01.000
+Because even with AI's help, I do not like editing. So I'd love to hear your thoughts. Uh, I'm looking at the chat and the over on LinkedIn. I don't know if I see any comments over there, but let me know what you think about that. Um, and while we do that, I will move on to recommendations. And so the first recommendation is, I mentioned him earlier. Uh, my friend, my friend and member of the Solo Ops Toolkit Pro, uh, Caleb Dempsey. So let me zoom in here. Fantastic.
+
+23
+00:00:00.000 --> 00:00:01.000
+Uh, so he has a great article, um, called Email Isn't Dead, We're in a Trust Recession. Uh, and I, I really liked this piece. There is one quote that stood out to me. I don't just like it cuz I, I'm in the screenshot here. I didn't actually realize that until I, I started reading it in my newsreader and then clicked through to the site to link it. But there's, there's something he said here. Oh, brother.
+
+24
+00:00:00.000 --> 00:00:01.000
+I'm, you know, I just, I had it in a— anyway, I'll keep this up. But I really, I really like his framing here. Right. Because the thing that he points out is even like AI can't build trust for you. Uh, so let's see the, oh yes, here we go. The real winners of, of the inbox will be the same people who always win, the ones who take the time and energy to build trust. And this is, this is really good. I think this is a really important point to make.
+
+25
+00:00:00.000 --> 00:00:01.000
+Um, oh, let's see. I saw a comment from Lauren here. I def still need to try, uh, test out ChatCut. I've had the tab open on my laptop for 2 months, but keep forgetting about it. Um, that's kind of how I felt. I, I was using Gling, um, which is transcript-based editing, and I just like, I felt like it missed the mark sometimes. But Jeff's demo at Momentum, uh, and, and then also seeing, um, uh, Tater's, uh, like short-form videos made me think, all right, well maybe I can at least try this out with short-form video. And so that's what I started doing, right? Especially 'cause it was like at no cost to me cause like the free plan, if you use your large language model exports in 1080, and I thought the Shorts were really good.
+
+26
+00:00:00.000 --> 00:00:01.000
+And so I started like recording and then putting it in and say like, cut this down to 3 minutes. And add, you know, add text, add burned-in captions in my brand. And it did a really good job. And I thought, well, let's see how it does with the longer form thing. So it took me a while to get to this point, right? Because I think the first time I heard Jeff talk about it was, well, perhaps it was mere weeks earlier at Ecamm, but it also could have been in, in July. Um, when, uh, when we spoke at Max Stock, I forget now, but, um, I'm really impressed with it. Uh, it is my main video editor now and I did, I did upgrade to like the starter plan just to get those couple of extra features.
+
+27
+00:00:00.000 --> 00:00:01.000
+And so I'm, I'm a big fan of it. Uh, it has really sped up the editing process for me and I think it is, I think it's improving my videos. Um, cuz it can do some of those things that I just wouldn't do. post-edit. So, okay, so Caleb, AI— oh yeah, so AI summaries, building trust. There are also really a lot of like good action items at the end of that piece, so I would strongly recommend it. Actually, I'll link it in the chat here. Is that gonna work? No, that was nonsense. Silly.
+
+28
+00:00:00.000 --> 00:00:01.000
+So my big takeaway from it and that quote, right, is that there are something like AI can do tasks for you, but there are some things that AI cannot do for you. And when you outsource craft and thinking to AI, you will be unable to build trust. I just also realized that the links are already in the description. Um, you will be unable to build trust because the ideas won't really be yours. And, uh, so in this piece, Caleb shares how, uh, we can build trust in a trust recession. So strongly recommend it. I really, really like this piece.
+
+29
+00:00:00.000 --> 00:00:01.000
+Um, the something fun recommendation is, uh, this awesome epic Christmas music mix from Samuel Kim, which— am I gonna get like a weird copyright strike if I play some of this? It's a mashup of Carol of the Bells and the Imperial March, and then separately Carol of the Bells and the Mandalorian theme. So he released both of these separately, and then I guess he got a lot of requests to make it longer because people were just looping it, so he released an hour-long that alternates between the two of them. Um, really big fan of this. I like it a lot. Uh, yeah, why don't I— I'll give, I'll give a little sample. Uh, I mean, it can't really be a copyright strike, right? Because like he's using— well, maybe he got the rights to it. Oh, was my system sounds not muted? Oh, I might get a copyright strike anyway because I was listening to Fall Out Boy before I came on here. So yeah, so this is super dope.
+
+30
+00:00:00.000 --> 00:00:01.000
+Uh, I've been pretty much listening to it all morning. Um, but that's my little holiday recommendation. It's— it works so well. Um, and he has like a lot of different mashups too. Uh, So he's got like Batman is here. I think I saw some Lord of the Rings stuff, which my daughter is super into now. Lots of Star Wars epic things. So a big fan of that channel. Oops. Ooh, spoiler alert for the next topic. So that is my recommendation. Let me— oh, you did not hear that, probably. Oh no. Okay, I see. I'm good now. I'm there.
+
+31
+00:00:00.000 --> 00:00:01.000
+Um, let's see. Uh, so I think you heard that because it was unmuted on that scene, and then it's not muted on this scene, which is good. Uh, okay. Uh, have you seen the guy on TikTok doing the Will It Star Wars series? No, I haven't. Is it also on Instagram? Because as an old— I'm like, I'm like a high school amount older than you. So as an old, I am not on TikTok. It scares and confuses me. My babysitter told me about it several years ago, and so I downloaded it and then like an hour went by and I was like, this is sorcery and I can't have this on my phone.
+
+32
+00:00:00.000 --> 00:00:01.000
+Um, but I will see if it's on Instagram because again, as an old, that's, that's where I hang out. Um, but yeah, share more if, uh, if you're willing and able. Um, I know, I know. I'll check. I know, I know. I'll check Instagram and send it to you. Thank you. I appreciate that.
+
+33
+00:00:00.000 --> 00:00:01.000
+I did get like a weird, uh, email from TikTok for Business that was like, hey, someone's trying to claim your TikTok for Business account. And I'm like, I don't have any of that. But I did log back into TikTok, uh, just to make sure that the email address that it sent me is not the one that TikTok knows about, which it definitely is not. So, uh, and then I was like, I can't be here, this is terrible. So, uh, that is exciting to me though. Um, all right. All right. Let's move on to the main event.
+
+34
+00:00:00.000 --> 00:00:01.000
+Actually, On My Mind is really the main event. This is something to help your systems. So, um, I got a harebrained idea, which spell checking this showed me that I thought it was harebrained, H-A-I-R dash brained. Uh, like, I don't know, like your brain is not getting enough protection and there you have hair growing on your brain or something, which is like kind of gross, uh, as I'm saying it out loud. And it's actually hare, like a, like a rabbit, H-A-R-E-brained, which I'm now going to make the leap because I didn't look this up beforehand, um, which makes me think it's like a bun, like it's like a stupid animal plan. Um, uh, now people are gonna yell at me like, oh, Rob, you know, hares are actually very intelligent. Um, I don't know anything about animals and I'm sorry about that. Uh, so anyway, I kind of, I got a harebrained idea on Wednesday.
+
+35
+00:00:00.000 --> 00:00:01.000
+So the 9th, uh, to do a 12 Days of Podcast Tools, um, for my, I, I won't call it nascent, but it's certainly inconsistent. Podcast, The Streamlined Podcaster. Um, and it's inconsistent because like I'm not doing a lot of podcast coaching anymore. And so I not want to, uh, produce that podcast as much anymore, but it's on RSS.com. And so, uh, I like using it and I do have some tips specifically for podcasters. And so I will usually do like these limited run series on it. So in September, I did like 30 days of podcast notes for International Podcast Month, which is September. So the rule for me, this also kind of helps me experiment with podcasting in a way that I'm less willing to do on Streamline Solopreneur.
+
+36
+00:00:00.000 --> 00:00:01.000
+So, I have a rule right now, at least with this show, that if I'm going to produce a bunch of episodes, it needs to be super easy, barely an inconvenience. And 1,000 points to anybody who gets that reference. And I need to be able to produce the— so I need to be able to produce the episodes quickly. It cannot take up a lot of my time. So with the 30 Days of Podcast Notes, what I would do at the beginning of each week is record 7 or so, and in one long audio recording, clap my hands between episodes and then upload that to Claude and say, here are 7 episodes for this series. Break it up by clap. Create the description. And upload it to RSS.com and schedule it for the appropriate day.
+
+37
+00:00:00.000 --> 00:00:01.000
+And RSS.com has an amazing API. And so Claude wrote a little script for me to send stuff to RSS.com. So it made producing that super easy. And so I thought, could I do that with, uh, this 12 Days of Podcast Tools idea? That I have, and so here is the final result. So spoiler alert, yes. So I go, I go deep into this in in the membership, but the things that I do here are. So I I used a yellow legal pad, and I wrote down twelve tools that I wanted to talk about. And again, it had to be really easy.
+
+38
+00:00:00.000 --> 00:00:01.000
+So I It like it couldn't take up a lot of my time. Also, like something else here is that given that 12 Days projects usually starts on December 12th, I had three days to get this up and running, and a lot of those days were going to fall in my vacation time, and so I wasn't going to be recording episodes of this harebrained scheme while you know while I was shut down. Right, for the end of the year. So I gave myself an ultimatum, uh, like if I couldn't get the whole thing done before my 11 AM meeting on Wednesday— so I thought about this at like 7:30 or 8 on Wednesday, uh, I wouldn't do it. And so I put together the list, I recorded all of the episodes as one file, recorded all 12 right in a row, clapped my hands in between each one as video as well. Uh, and then I use ChatCut and a number of other tools to do the tasks for me, from editing to adding graphics to creating the, uh, the custom episode graphics or custom episode artwork, uh, and then uploading them to RSS.com. And you saw, you saw the final result here, right? Which is 12 episodes scheduled starting On December 12th, going to the 23rd. So this is 12 episodes.
+
+39
+00:00:00.000 --> 00:00:01.000
+I guess it's 12 days, but maybe, maybe I did my math wrong there too, even though I definitely didn't because 12 plus— anyway, I like, I guess like counting, counting December 12th makes it 12 days unless I'm like really missing an episode that was uploaded, but Anyway, neither here nor there. So let's pick on Ecamm since I love, or I guess ChatGPT. Let's do Ecamm. So if we go in here, now the one thing I should have done that maybe I could still do is I didn't have a disclosure that all of these were written by AI, these descriptions. But it also seems to take my intro nearly verbatim and make it the description. So it gathered, it wrote the description, it gathered the show notes using my affiliate links because it has my affiliate links. It created this episode artwork and it uploaded everything. It's a video, so it's gonna go to YouTube and Apple Music and Spotify, uh, Apple Podcasts.
+
+40
+00:00:00.000 --> 00:00:01.000
+It will not go to Spotify. Um, and I was able to do all of this in 3 hours. So, uh, for all the grief that I give AI, I wouldn't have been able to do this experiment. without AI from gathering notes. So like one of the things I did was, uh, I guess a little sneak preview of what you get in the membership, but I wrote down my tools and I said, these are the tools I wanna talk about. Look across all of my content and give me direct quotes for things I have said about each of these tools. Because again, I didn't wanna spend a bunch of time like scripting or writing out bullet points for each tool. And all of them are tools I've used and I've talked about.
+
+41
+00:00:00.000 --> 00:00:01.000
+And so the less ad-libbing I could do, the faster I knew the process would go. Uh, and again, it worked like gangbusters. Like, uh, like I hit export as, or publish, I guess, or schedule as I was going into my 11 o'clock meeting. So super pleased with the way Uh, all of that turned out. Um, and, you know, I just think it did a really good job. And so, uh, if you want to— what am I doing? Where's my scenes? Uh, um, if you want to— I think I was here, right? Yeah. So if you want to get a full walkthrough of everything I did, of everything I used, to make that happen, to produce 12 videos in 3 hours from idea to scheduled out. I walk through the whole thing in Solo Ops Toolkit Pro.
+
+42
+00:00:00.000 --> 00:00:01.000
+You can learn more over at streamlined.fm/pro. And let's see, uh, you can get— so there, if you're on the newsletter, you'll get a better discount actually. But, uh, you can get 25% off your first 6 months with the code STREAMLINER. And if you're on the newsletter, check the bottom of the newsletter for a better code. Or if you want to join the newsletter, you can do that over at streamline.fm, uh, and, and you'll get that email. So, uh, that is the whole kit and caboodle though. That is it for this video, uh, this livestream. I just, I just went into wrapping up the video thing.
+
+43
+00:00:00.000 --> 00:00:01.000
+Uh, so thank you everybody who was here. I will go over to LinkedIn one more time and make sure I didn't miss any comments over there. But, uh, yeah, that's it for the Friday wrap-up for December 11th, 2026, the penultimate livestream for 2026. Make sure to join me next week. It's the last one. It'll be this festive, maybe slightly more. Maybe I'll wear my Yankees ugly Christmas sweater or my Star Wars. Star Wars will be better, right? MLB's on lockout. I don't want to wear their stuff. So I will wear my Star Wars Christmas sweater for that livestream.
+
+44
+00:00:00.000 --> 00:00:01.000
+Thank you,  everybody, who is here. Shout out to Lauren and Rich, who were active in the chat. And until next time, I hope you find some space in your weekend.
