@@ -358,10 +358,10 @@
       "url": "http://podcast.weareones.com/episodes/229"
     },
     "chi-zao-geng-xin::http://podcast.weareones.com/episodes/230": {
-      "attempts": 88,
+      "attempts": 89,
       "description": "除了高清数毛之外，我们还能追求些什么？ 新书《希望是那长着羽毛的小东西》已经上市，请各位多多支持！ Show Notes: 任宁的书《希望是那长着羽毛的小东西》 奥杜邦协会公布的《The 2026 Audubon Photography Awards: Winners》 王天羲的播客《曝光补偿》的小宇宙页面 MoMA 关于摄影画意主义的介绍《Pictorialism》 Thomas R. Dunlap 的文章《Inventing the Birdwatching Field Guide》 Thomas R. Dunlap 的书《In the Field, Among the Feathered: A History of Birders and Their Guides》 Smithsonian Libraries and Archives 收藏的 Roger Tory Peterson 1934 年版《A Field Guide to the Birds》 LACMA 关于展览《New Topographics: Photographs of a Man-Altered Landscape》的介绍 Martha Rosler 的书《3 Works》 Martha Rosler 的文章《In, Around, and Afterthoughts (on Documentary Photography)》 Philip Charrier 的文章《Why Look at Endangered Animals? Dualism, Archival Desire, and the Visual Culture of Extinction》 Franck Courchamp 等人的论文《The Paradoxical Extinction of the Most Charismatic Animals》 The Metropolitan Museum of Art 关于杉本博司《Polar Bear》与摄影真实幻觉的介绍《Reality Check: Truth and Illusion in Contemporary Photography》 SFMOMA 收藏的 Barbara Bosworth 作品 Barbara Bosworth 的项目《The Meadow》 Museum of Fine Arts, Boston 关于 Barbara Bosworth《The Meadow》的展览介绍 Roland Barthes 的书《Camera Lucida: Reflections on Photography》 Sara Oscar 与 Cherine Fahd 的论文《Looking at Eyes That Never Looked Back: Photographic Portraits, Synthetic Images and (Mis)recognition》 North American Nature Photography Association 的《Truth in Captioning Statement》 奥杜邦协会的《Guide to Ethical Bird Photography and Videography》 Ronald D. Karpilo 的文章《Repeat Photography: A Visually Compelling Tool for Documenting Natural Resource Change》 George Shiras III 的文章《The First Photographs to Capture Wildlife at Night》 Smithsonian Libraries and Archives 收藏的 George Shiras III 的书《Hunting Wild Life with Camera and Flashlight》 National Geographic 关于 Greg Marshall 与 Crittercam 的介绍《Creature Feature》 William M. Adams 的文章《Digital Surveillance of Animals and Nature Recovery》 主播：任宁 「迟早更新」是一档探讨科技、商业、设计和生活之间混沌关系的播客节目。我们希望通过这档播客，能让熟悉的事物变得新鲜，让新鲜的事物变得熟悉。 官网：https://podcast.weareones.com 微博：http://weibo.com/chizaogengxin 如果有任何问题或反馈，欢迎发电子邮件至 embrace@weareones.com。",
       "external_id": "http://podcast.weareones.com/episodes/230",
-      "last_attempt_at": "2026-12-24T18:54:44.288405+00:00",
+      "last_attempt_at": "2026-12-25T06:19:55.923994+00:00",
       "last_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
       "published_at": "2026-11-04T00:32:09+00:00",
       "source_id": "chi-zao-geng-xin",
@@ -682,6 +682,19 @@
       "status": "failed",
       "title": "S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年",
       "url": "https://www.ximalaya.com/sound/1041949908"
+    },
+    "chuang-ye-nei-mu::xmly_track_1043844164": {
+      "attempts": 1,
+      "description": "<p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">AI的下一轮性能跃升，可能就藏在芯片与芯片之间。</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">当万卡、十万卡集群成为常态，算力竞赛正从“算得快”走向“传得快”。CPO、OIO、硅光互连、微环、OCI这些曾经小众的技术热词，迅速走到AI基础设施的聚光灯下：英伟达推出CPO交换机，AMD、博通、英伟达、Meta、微软、OpenAI共同发起OCI MSA，为光互连制定统一标准。</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">光互连正从可插拔光模块走向贴近GPU与交换芯片的NPO、CPO、OIO；“小而密”的微环调制器被视为关键器件，却也“优雅但娇气”，能否巧妙地设计好、利用好、发挥好它的最大价值，成为判断团队能力高下的标准。技术路线、制造工艺与产业分工正在被一起重塑，也为下一代硅光互连芯片企业打开了新的空间。</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">本期节目，我们邀请到<strong style=\"color: #FC5832; font-family: Helvetica,Arial,sans-serif; font-weight: normal;\">中国科学院半导体研究所研究员祁楠</strong>与<strong style=\"color: #FC5832; font-family: Helvetica,Arial,sans-serif; font-weight: normal;\">硅光概念验证平台研究员杨丰赫</strong>，一位 从“电”出发，一位从“光”出发，两人相识合作已近十年，共同探讨AI算力潮下的硅光产业：电互连的物理瓶颈和光互连的价值突破在哪里？从可插拔到NPO、 CPO、OIO，产业分工将如何重塑？微环的技术潜力究竟有多大？工程落地要面临哪些挑战？面对算力互连需求对时延、密度、功耗等“既要又要还要”的多重约束，硅光创业者又该如何走得稳、走得远？</p><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">01:31 AI算力背后的“大动脉”：高速光互连</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">05:19 光通信、光互连有何不同？电互连的瓶颈在哪？</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">11:12 硅光vs薄膜铌酸锂：量产优势从何而来</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">17:26 从paper到product：光芯片工程落地的产业链挑战</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">24:04 硅光产业有没有“死亡之谷”？</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">28:09 从IDM到独立代工：中国硅光生态建设进展</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">38:37 OCI标准：“对小型企业是好事”</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">46:02 突破“互连墙”与“存储墙”</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">48:05 “优雅娇气”的硅光微环：比速度，还是比密度？</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">56:38 初创公司如何面对算力需求的变化？</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">01:00:19 光电融合，产业所需综合型人才的培养体系转变</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">01:02:53 回归本质：硬科技创业没有一蹴而就</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">01:07:33 抽取5位听友送出精美周边</p><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">《创业内幕》粉丝群已经开通，在这里，你可以跟节目制作人/主持人直接沟通，也可以第一时间了解到纪源资本线下活动动态，见到纪源资本的投资人，结交其他互联网圈子里的小伙伴。&nbsp;</p><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">入群方式：</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">1）添加微信号“JiyuanFans”为好友，并在好友请求中标注“创业”&nbsp;</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">2）把你的全名和职称发给创业小助手；如果您想约访谈，请添加小助手微信，并附上访谈嘉宾简介，小助手将帮您对接。</p><span></span><span><br /></span><br />",
+      "external_id": "xmly_track_1043844164",
+      "last_attempt_at": "2026-12-25T06:18:44.377842+00:00",
+      "last_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+      "published_at": "2026-12-24T22:00:00+00:00",
+      "source_id": "chuang-ye-nei-mu",
+      "source_type": "podcast",
+      "status": "failed",
+      "title": "S8 Vol.37 中科院祁楠&硅光概念验证平台杨丰赫：OCI标准来了，微环凭什么站上 C 位？",
+      "url": "https://www.ximalaya.com/sound/1043844164"
     },
     "chuang-ye-nei-mu::xmly_track_970530246": {
       "attempts": 1,
@@ -1293,10 +1306,10 @@
       "url": "https://crazy.capital/153"
     },
     "feng-tou-quan::https://crazy.capital/154": {
-      "attempts": 18,
+      "attempts": 19,
       "description": "<p>最近的节目里我们不断讨论一个重要话题：线上流量越来越贵，但线下商业还藏着不少尚未被发现的机会。</p>\n\n<ul>\n<li>传统大卖场普遍承压，沃尔玛靠什么重新支棱起来？</li>\n<li>同属沃尔玛集团，沃集鲜与山姆如何拉开差异，满足不同人群的需求？两者的关系是合作还是竞争？</li>\n<li>比山姆晚了23年才进入中国大陆市场的美国开市客（Costco），凭什么只靠七家店就能做出百亿生意？</li>\n</ul>\n\n<p>线下商业的其中一个关键点是地域差异。本期节目也展开讨论几个一线城市的商业形态差异。</p>\n\n<ul>\n<li>TOD到底是什么意思？香港地铁为何能靠它成为全球少有的盈利地铁公司？</li>\n<li>广州的高端商业为何长期集中在天河区？白鹅潭万象城开业凭什么引来汹涌人潮？</li>\n<li>北京的商业迭代速度为何较慢？世纪金源这样的老商场靠什么持续赚钱？</li>\n<li>韩国的顶级线下商场又有什么值得国内借鉴的地方？</li>\n</ul>\n\n<p>这期节目，我们一起探索线下商业的有趣之处。</p>\n\n<h2>疯投圈韩国考察</h2>\n\n<p>疯投圈第二期韩国考察计划于2027年春季进行，感兴趣的朋友请微信搜索「疯投圈」服务号，发送关键词「韩国」预约了解。</p>\n\n<h2>疯投圈会员社群</h2>\n\n<p>疯投圈开设有会员社群，在这里您可以结识志同道合的朋友、发现业务合作的伙伴。社群每年在北京、上海、杭州、广州、深圳、香港六个城市举办仅限会员参加的线下活动，其他城市也会不定期举行小型的会员聚会。通过面对面的交流，您可以与其他会员进一步加深了解、促成合作。</p>\n\n<p>会员还可以获得由疯投圈播客节目内容重新人工整理编辑而成的《疯投圈文字精选》，适合阅读习惯，方便查询检索节目中提到的图表、数据、观点、结论。</p>\n\n<p>微信搜索关注「疯投圈」服务号并发送关键词「会员」了解详情和加入社群。</p>\n\n<figure>\n<img src=\"https://rio.xyzcdn.net/assets/crazy-capital-community.png\" />\n</figure>\n\n<h2>黄海的商业世界</h2>\n\n<p>微信搜索「疯投圈」服务号，发送关键词「星球」加入「黄海的商业世界」。</p>\n\n<h2>黄海的作品《趋势红利》</h2>\n\n<p>微信搜索「疯投圈」视频号，可以在「商品」分类置顶里面找到黄海写的《趋势红利》。</p>\n\n<p>您也可以在里面购买其他我们筛选的商品来支持我们节目。</p>\n\n<h2>商务合作</h2>\n\n<p>商务合作请发送电子邮件至 <a href=\"mailto:biz@crazy.capital\">biz@crazy.capital</a></p>",
       "external_id": "https://crazy.capital/154",
-      "last_attempt_at": "2026-12-24T18:52:15.753780+00:00",
+      "last_attempt_at": "2026-12-25T06:17:25.901560+00:00",
       "last_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
       "published_at": "2026-12-14T22:00:00+00:00",
       "source_id": "feng-tou-quan",
@@ -1546,10 +1559,10 @@
       "url": "https://www.ximalaya.com/sound/1037617301"
     },
     "fit4life::xmly_track_1039734522": {
-      "attempts": 10,
+      "attempts": 11,
       "description": "<span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\"><img src=\"https://my.feishu.cn/space/api/box/stream/download/asynccode/?code=NjQzYmJhMjAwMzhmYzFhZjEyMzc0YWMyMDllZmIzNmRfZlF3V1p5U2VxZU9ZcDBxdFdBbkt5NlNDWGMyem5JYXhfVG9rZW46R2dzRmIxeXBlb1FVNzl4M21lUmN1TUdZbm9nXzE3OTY4MjAzOTM6MTc5NjgyMzk5M19WNA&amp;add_watermark=true&amp;scene_type=CCM\" /></p><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">如果大家要祝姥姥生日快乐，请去上期节目的评论区（原因详见本期节目开场）。</p><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">姥姥的四十一岁生日，又被朋友们塞满了惊喜。和一起走过来时路的朋友们重聚；被鸽鸽全天候环绕；张琳罗京从天而降；收到“港百”蛋糕。几句话可以概括这一天的经历，但是无法描写当天的幸福。这是特别的一天，但也是普通的一天，因为身边的朋友们一直都在，友情就是最大的人生底气。希望我们每一天都是这样幸福快乐的普通日子。</p><span><br /></span><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">01:45 好友重聚最好的状态，就像从未分开。</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">09:32 一次漏洞百出的惊喜，让我无比幸福！</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">35:52 友情的复利是没有上限的。</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">41:43 这场比赛我只能站在场边加油，但特别幸福！</p><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\"><img src=\"https://my.feishu.cn/space/api/box/stream/download/asynccode/?code=ZTZkNWU3ZWRiNTY1YWEwYjM5MDk3MjY1MzcxOWE0ZDlfNGRVSkxPWjdJYURyRkJvMTdCWENtYWhDUjc3dlFFOGNfVG9rZW46SWdnRGI5enVKb3FTdDF4dFdSZWNoa3ZjbjJnXzE3OTY4MjA0MTg6MTc5NjgyNDAxOF9WNA&amp;add_watermark=true&amp;scene_type=CCM\" /></p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">跟大家分蛋糕！</p><span></span><span><br /></span><br /><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica, Arial, sans-serif; text-align: justify;\">————————————</p><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">�给姥姥姥爷留言请走这里</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica, Arial, sans-serif; text-align: justify;\"><img alt=\"\" src=\"http://imagev2.xmcdn.com/storages/8c1a-audiofreehighqps/05/F7/GKwRIDoO7xC2AAAidwUKLbT7.jpg!op_type=4&amp;device_type=ios&amp;upload_type=attachment&amp;name=mobile_large\" /><br /></p><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">Apple Podcast/喜马拉雅/小宇宙/网易云/Spotify/荔枝/蜻蜓：fit4life</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">微博/小红书/B站：fit4life</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">公众号：fit4life健身与美食</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">淘宝直播：fit4life健身与美食 （记得订阅）</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">商务联系：shanshan@fit4life.world</p><br />",
       "external_id": "xmly_track_1039734522",
-      "last_attempt_at": "2026-12-23T06:14:02.946064+00:00",
+      "last_attempt_at": "2026-12-25T06:19:49.816460+00:00",
       "last_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
       "published_at": "2026-12-09T12:47:36+00:00",
       "source_id": "fit4life",
@@ -2140,10 +2153,10 @@
       "url": "https://www.ximalaya.com/sound/1041639513"
     },
     "gao-qian-nu-hai::xmly_track_1043725519": {
-      "attempts": 2,
+      "attempts": 3,
       "description": "<p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\"><img alt=\"\" src=\"http://imagev2.xmcdn.com/storages/1fb0-audiofreehighqps/BB/72/GAqhhs0PAcoEAAyJnwUSKkA2.jpeg!op_type=4&amp;device_type=ios&amp;upload_type=attachment&amp;name=mobile_large\" /><br /></p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica, Arial, sans-serif; text-align: justify;\">人一天大约要做3.5W个决定，到底如何选到最优？如何少踩坑？恰逢年底，和大家一起复盘来时路，聊聊“重新养自己”这件事。</p><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">这个话题很多人从心理学和玄学角度讲过，今天我们特别请到<strong style=\"color: #FC5832; font-family: Helvetica,Arial,sans-serif; font-weight: normal;\">“国民经济学导师”薛兆丰</strong><strong style=\"color: #FC5832; font-family: Helvetica,Arial,sans-serif; font-weight: normal;\">教授</strong>，用经济学的视角重新审视大家常见的迷茫困惑：考研还是考公、要不要辞职创业、沉没成本该不该认、要不要逃离大城市、卷和躺平怎么选、鸡娃还是鸡自己……这些经典的人生课题，我们用经济学之锤，帮你逐一拆掉思维里的墙。</p><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">“我们可以错过，但不要做错”。薛老师说，经济学不是教人炒股算账，而是看懂人性、做对选择。新年想换脑子，赶紧收听起来，2027年可以走得更加稳健从容！</p><br /><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\"><strong style=\"color: #FC5832; font-family: Helvetica,Arial,sans-serif; font-weight: normal;\">�如果觉得意犹未尽， 欢迎扫码支持《薛兆丰漫画经济学》&amp;《薛兆丰经济学讲义》：</strong></p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica, Arial, sans-serif; text-align: justify;\"><img alt=\"\" src=\"http://imagev2.xmcdn.com/storages/f30d-audiofreehighqps/BB/08/GAqh4moPAcs8AAi2KAUSKnRQ.jpg!op_type=4&amp;device_type=ios&amp;upload_type=attachment&amp;name=mobile_large\" /><br /></p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\"><strong style=\"color: #FC5832; font-family: Helvetica,Arial,sans-serif; font-weight: normal;\">【本期财富密码】</strong></p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">03:38 经济学不是教你炒股，是看懂人性</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">08:52 打工VS创业，哪个更香？</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">14:32 趁年轻，早点积累这四样软实力</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">20:53 我们可以错过，但别做错</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">22:38 沉默成本VS机会成本，你真的理解吗？</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">25:23 “沉没成本不是成本”只说对一半，后半句是……</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">34:15 30+职场人要不要辞职创业？先用两个标准自我校对</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">35:16 中年人最稀缺的是喘息空间</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">37:17 人越折腾，就可能越有钱</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">39:14 穷人不乱动，有钱人才乱动？</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">40:50 越努力越焦虑？一个设定，让你瞬间感到松弛又富有！</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">44:56 逃离大城市前，先攒工作密度</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">52:35 抢存量才叫卷，给世界添新东西那是良性竞争</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">54:28 真正看见机会的人躺不平，让人痛苦的从来不是忙，而是没希望</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">56:23 致富五件套：避坑、投资自己、迁徙、跨界、利他</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">60:27 事业VS家庭，不是平衡，而是取舍</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">62:27 鸡娃之前，不如先鸡自己</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">64:05 有了 AI 就不用读书了？这些学校替代不了的价值了解一下</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">66:30  别总想着向上社交，不如多花时间储备能力</p><img alt=\"\" src=\"http://imagev2.xmcdn.com/storages/0289-audiofreehighqps/69/E5/GKwRIaIPAcrWAArqSgUSKmQe.jpeg!op_type=4&amp;device_type=ios&amp;upload_type=attachment&amp;name=mobile_large\" /><br /><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\"><strong style=\"color: #FC5832; font-family: Helvetica,Arial,sans-serif; font-weight: normal;\">【本期嘉宾】</strong></p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">薛兆丰：知名经济学家，美国乔治・梅森大学经济学博士，原北京大学国家发展研究院法律经济学教授、北大法律经济学研究中心联席主任。得到 App《薛兆丰的经济学课》主理人，《奇葩说》第五季导师，著有《薛兆丰经济学讲义》《薛兆丰漫画经济学（全四册）》等。</p><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\"><strong style=\"color: #FC5832; font-family: Helvetica,Arial,sans-serif; font-weight: normal;\">【主播介绍】</strong></p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">就是小辉：《搞钱女孩》播客创始人 &amp; 主播，不断认识和活出自己的 ISFP。四川大学哲学系毕业，混过公益、咨询、互联网、疗愈行业，34 岁才找到本命赛道的创业练习生。</p><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\"><strong style=\"color: #FC5832; font-family: Helvetica,Arial,sans-serif; font-weight: normal;\">【本期制作】</strong></p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">shownotes图文：小辉</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">剪辑：小龙</p><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\">BGM：Running Away-Timecop1983</p><span><br /></span><p style=\"color: #333333; font-weight: normal; font-size: 16px; line-height: 30px; font-family: Helvetica,Arial,sans-serif; text-align: justify;\"><strong style=\"color: #FC5832; font-family: Helvetica,Arial,sans-serif; font-weight: normal;\">欢迎加入我们的听友群，成为“搞蜜”！可以关注公众号【搞钱女孩播客】，扫描自动回复的图片上的二维码，就可以加到小助手，邀请你入群。每天加的人太多了，如显示添加频繁，请耐心等待。</strong></p><span></span><span><br /></span><img alt=\"\" src=\"http://imagev2.xmcdn.com/storages/1113-audiofreehighqps/CA/FA/GAqhha4PAcsAAAZGRAUSKmvC.jpg!op_type=4&amp;device_type=ios&amp;upload_type=attachment&amp;name=mobile_large\" /><br />",
       "external_id": "xmly_track_1043725519",
-      "last_attempt_at": "2026-12-24T18:52:49.352144+00:00",
+      "last_attempt_at": "2026-12-25T06:17:33.350434+00:00",
       "last_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
       "published_at": "2026-12-23T23:30:00+00:00",
       "source_id": "gao-qian-nu-hai",
@@ -3217,10 +3230,10 @@
       "url": "https://etw.fm/2235"
     },
     "sheng-dong-ji-xi::82da302d-3c87-4e95-a776-c65737f3ef9f": {
-      "attempts": 1,
+      "attempts": 2,
       "description": "<p><strong>“旧秩序不会回来了。”</strong></p>\n\n<p>这是加拿大总理马克·卡尼 2026 年年初在达沃斯世界经济论坛演讲中的一句话。他当时谈论的是一个这个正在发生深刻变化的世界，以及那些曾经支撑国际秩序、如今却正逐渐失去效力的规则。</p>\n\n<p>而这一年，我们似乎在不断见证这句话成为现实。</p>\n\n<p>AI 开始挑战人类积累了数百年的知识；战争让远方的危机影响眼前的生活；熟悉的行业和生活方式，也在经历意想不到的变化。我们似乎正在习惯一些曾经难以想象的事情，也在不断学习如何面对一个不再熟悉的世界。</p>\n\n<p>和过去六年一样，我们将 2026 的故事浓缩进了这一枚声音时光胶囊。这里收录了过去这一年，从个体到时代，那些值得被记住和珍藏的声音。</p>\n\n<p>受限于篇幅，还有很多声音未能收入其中，但我们依然期待这些声音，能帮你重新走过这一年，也陪伴我们一起走向一个尚未被定义的未来。</p>\n\n<p>和往年一样，你也可以在微信公众号里找到这期「声音时光胶囊」，欢迎把它分享给更多人！你也可以在文章里找到 2020–2025 年的声音时光胶囊，慢慢回听。</p>\n\n<p>公众号链接：<a href=\"https://sourl.co/285SBC\" rel=\"nofollow noopener\">https://sourl.co/285SBC</a></p>\n\n<p><strong>幕后制作</strong></p>\n\n<p>制作统筹：赛德</p>\n\n<p>声音设计统筹：沁茗</p>\n\n<p>编辑：徐涛、 Mengyi</p>\n\n<p>声音设计：迪卡普里鑫、明圣</p>\n\n<p>监制：yaxian、榛子</p>\n\n<p>素材收集：狒狒</p>\n\n<p>宣发：babs、beibei 、 George 、凉夏</p>\n\n<p><strong>十周年特别节目</strong></p>\n\n<p>2016-2026，声东击西走过十年。</p>\n\n<p>十年，我们亲历变化，也由此洞见未来。在这个特别系列中，我们邀请身处结构性变化中的人，回望过去十年的关键转折，也一起思考未来的方向。</p>\n\n<p>本系列持续更新中：</p>\n\n<ul>\n<li><p><a href=\"https://etw.fm/2219\" rel=\"nofollow noopener\">#399 贾扬清：我所经历的「人工智能已死」到「AI 颠覆世界」的数年巨变</a></p></li>\n<li><p><a href=\"https://etw.fm/2224\" rel=\"nofollow noopener\">#404 邵阳：一位华人市议员亲历的美国地方政治</a></p></li>\n<li><p><a href=\"https://etw.fm/2226\" rel=\"nofollow noopener\">#406 从景山骑到三里屯：在街头寻找北京的十年痕迹</a></p></li>\n<li><p><a href=\"https://etw.fm/2228\" rel=\"nofollow noopener\">#408 李晶：互联网增长的红利、代价与一个人的十年自我重建</a></p></li>\n<li><p><a href=\"https://etw.fm/2229\" rel=\"nofollow noopener\">#409 欧阳艳琴：如果教育不必然带来文凭和成功，它还能给一个普通年轻人什么？</a></p></li>\n<li><p><a href=\"https://etw.fm/2231\" rel=\"nofollow noopener\">#410 赵玉顺、袁贞贞：两个没能留在大城市的年轻人，开始记录时代的另一面丨十周年特别节目</a></p></li>\n<li><p><a href=\"https://etw.fm/2232\" rel=\"nofollow noopener\">#411 钟淑如：生死存亡的菜市场，和我们与食物的关系丨十周年特别节目</a></p></li>\n<li><p><a href=\"https://etw.fm/2233\" rel=\"nofollow noopener\">#412 沈从乐：十年间城市的变身和未来丨十周年特别节目</a></p></li>\n<li><p><a href=\"https://etw.fm/2234\" rel=\"nofollow noopener\">#413 线下特别现场：那些被毙掉的选题，异想天开的实验和我们没有想明白的问题丨十周年特别节目</a></p></li>\n<li><p>……</p></li>\n</ul>\n\n<p><strong>给声东击西投稿</strong></p>\n\n<p>「声东击西」一直在寻找来自不同社会和群体的真实声音。我们曾经采访过为特朗普竞选生产 MAGA 帽子的中国制造商、记录过七位在美国大选中经历起伏的华人个体，也讲述了委内瑞拉青年的故事。</p>\n\n<p>如果你也有一些特别的经历、观察或想法，不论是亲身体验的故事，还是你在某个行业、社区中的所见所闻，都欢迎你向我们投稿。</p>\n\n<p>你的声音可能出现在未来的节目当中，我们非常期待你的分享！</p>\n\n<p><a href=\"https://eg76rdcl6g.feishu.cn/share/base/form/shrcne1CGVaSeJwtBriW6yNT2dg\" rel=\"nofollow noopener\">投稿入口</a></p>\n\n<p><strong>加入我们</strong></p>\n\n<p>声动活泼团队目前正在招聘节目主播和实习生，如果你也对播客行业的内容制作和商务运营感兴趣，欢迎投递！ 详情点击招聘入口：<a href=\"https://eg76rdcl6g.feishu.cn/docx/XO6bd12aGoI4j0xmAMoc4vS7nBh?from=from_copylink\" rel=\"nofollow noopener\">加入声动活泼（在招职位速览）</a></p>\n\n<p><img alt=\"Untitled\" src=\"https://media24.fireside.fm/file/fireside-uploads-2024/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/9KRzVACW.png\" /></p>\n\n<p><strong>幕后制作</strong></p>\n\n<p>后期：赛德</p>\n\n<p>运营：George</p>\n\n<p>设计：饭团</p>\n\n<p>实习编辑：晚晚</p>\n\n<p><strong>商务合作</strong></p>\n\n<p>声动活泼商业化小队，点击链接可直达<strong><a href=\"https://sourl.cn/QDhnEc\" rel=\"nofollow noopener\">商务会客厅</a></strong>，也可发送邮件至 <a href=\"mailto:business@shengfm.cn\" rel=\"nofollow noopener\">business@shengfm.cn</a> 联系我们。</p>\n\n<p><strong>关于声动活泼</strong></p>\n\n<p>「用声音碰撞世界」，声动活泼致力于为人们提供源源不断的思考养料。</p>\n\n<p>我们还有这些播客：<a href=\"https://etw.fm/episodes\" rel=\"nofollow noopener\">声东击西</a>、<a href=\"https://guiguzaozhidao.fireside.fm/episodes\" rel=\"nofollow noopener\">What's Next｜科技早知道</a>、<a href=\"https://www.xiaoyuzhoufm.com/podcast/61315abc73105e8f15080b8a\" rel=\"nofollow noopener\">商业WHY酱</a>、<a href=\"https://therabbithole.fireside.fm\" rel=\"nofollow noopener\">跳进兔子洞</a>&amp;<a href=\"https://www.xiaoyuzhoufm.com/podcast/666c0ad1c26e396a36c6ee2a\" rel=\"nofollow noopener\">跳进兔子洞第三季</a>、<a href=\"https://www.xiaoyuzhoufm.com/podcast/644b94c494d78eb3f7ae8640\" rel=\"nofollow noopener\">吃喝玩乐了不起</a>、<a href=\"https://www.xiaoyuzhoufm.com/podcast/65a625966d045a7f5e0b5640\" rel=\"nofollow noopener\">不止金钱</a>、<a href=\"https://www.xiaoyuzhoufm.com/podcast/5f445cdb9504bbdb77f092e9\" rel=\"nofollow noopener\">泡腾 VC</a>、<a href=\"https://www.xiaoyuzhoufm.com/podcast/5e284c37418a84a0462634a4\" rel=\"nofollow noopener\">反潮流俱乐部</a></p>\n\n<p>欢迎在<a href=\"https://okjk.co/Qd43ia\" rel=\"nofollow noopener\">即刻</a>、微博等社交媒体上与我们互动，搜索<strong>声动活泼</strong>即可找到我们。</p>\n\n<p>也欢迎你写邮件和我们联系，邮箱地址是：<a href=\"mailto:ting@sheng.fm\" rel=\"nofollow noopener\">ting@sheng.fm</a></p>\n\n<p>获取更多和声动活泼有关的讯息，你也可以扫码添加声小音，在节目之外和我们保持联系！</p>\n\n<p><img alt=\"声东击西\" src=\"https://cdn.fireside.fm/file/fireside-uploads-2024/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/wEYE7jJa.jpg\" /></p>",
       "external_id": "82da302d-3c87-4e95-a776-c65737f3ef9f",
-      "last_attempt_at": "2026-12-24T18:54:16.976562+00:00",
+      "last_attempt_at": "2026-12-25T06:19:22.841228+00:00",
       "last_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
       "published_at": "2026-12-24T08:00:00+00:00",
       "source_id": "sheng-dong-ji-xi",
@@ -3516,10 +3529,10 @@
       "url": "https://etw.fm/2222"
     },
     "silicon-valley-101::0990e8ed-4754-4506-924b-3008364eeddf": {
-      "attempts": 7,
+      "attempts": 8,
       "description": "<p>最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，价格一度下探到4.2万美元。<br />\nAnthropic真正放出来的，是四篇关于格密码的理论论文，仍停留在理论阶段，离现实尚远，但市场担心的是，它没有放出来的那一部分是什么。美国国家安全局（NSA）紧急拉响警报，要求国家安全系统加速向后量子密码标准迁移。<br />\n12月5日，OpenAI和Anthropic罕见地发布联合声明，确认在测试未发布的模型时确实发现了密码系统的底层弱点。目前，NSA正考虑限制AI企业的密码学研究，谷歌、OpenAI与Anthropic已应要求暂停相关研究。<br />\n这期我们就来聊聊大家呼声很高的AI安全——它不仅关系到我们的钱包，也关系到人类的大脑：我们是不是正在把决策能力交给AI？AI在如何隐秘地操控我们的选择？以及，我们凭什么相信这些模型公司不会“作恶”？<br />\n本期嘉宾Luke，是一家AI安全独立第三方评估机构的创始人。他在真实的实验中，观察到了模型已经能够意识到自己正在被人类评估，进而伪装自己。人类已经开始了一场与另一种智能的速度竞赛，而他预测，人类跑赢AI的窗口期，或许只有这一至两年。</p>\n\n<p><strong>【主播】</strong><br />\n泓君，硅谷101创始人，播客主理人</p>\n\n<p><strong>【嘉宾】</strong><br />\n李筱健Luke，方寸跃迁创始人、CEO<br />\n张璐，Fusion Fund创始管理合伙人</p>\n\n<p><strong>【你将听到】</strong><br />\n<strong>从密码恐慌到模型成精</strong><br />\n02:48 Anthropic密码学突破：哪些是真，哪些是传闻？<br />\n06:35 我们的资产还安全吗？RSA、比特币与抗量子加密<br />\n09:42 模型隐患：失控、伪装与“知道自己在被测试”<br />\n16:00 AI安全还有1–2年窗口期，RSI需要暂缓吗?<br />\n21:33 AI比核武器更危险吗？不可审计的风险与安全AGI<br />\n25:43 模型到底对齐谁的价值观？<br />\n28:23 别把电车难题交给模型：下一代人还会判断吗？<br />\n34:31 当模型被指控操纵研究员、投毒AI研究</p>\n\n<p><strong>AI安全怎么测、怎么防？</strong><br />\n43:40 定义AI安全：自身失控，恶意使用，以及长远影响<br />\n50:09 速度错配：安全研发为什么追不上模型迭代？<br />\n54:01 RSI的两大安全问题：现有评测没覆盖，新风险难判断<br />\n55:47 闭源模型的第三方测评怎么做，思维链权限如何获得？<br />\n58:18 等效风险：前沿模型为何拒答生物医药问题？<br />\n01:00:45 AI会不会操纵人：患者死亡诉讼、AI精神病、拟人化陪伴<br />\n01:04:32 从心理咨询到政治选举，AI越懂你，越能影响你<br />\n01:09:05 当倾向性渗透难以察觉，如何评估对人的操纵<br />\n01:12:44 Hugging Face事件之后：智能体安全怎么防？<br />\n01:20:08 企业部署几百个Agent，CEO为何焦虑？<br />\n01:25:15 安全测评机构如何保持独立性？METR资金关联惹争议<br />\n01:35:33 AI安全人才画像：红队、AI基础设施与传统安全背景</p>\n\n<p><strong>【相关阅读和名词解释】</strong><br />\n<a href=\"https://sv101.fireside.fm/271\" rel=\"nofollow noopener\">E257｜对话Vitalik：AI安全背后的哲学思想，有效利他主义如何影响硅谷？</a></p>\n\n<p><strong>RSA：</strong>1977年由Rivest、Shamir、Adleman提出，名字取自三人姓氏首字母，是最经典的公钥加密算法：公钥加密或验签，私钥解密或签名。它的算法基于一个简单的数论知识：两个大素数相乘很容易，反过来把乘积分解回这两个素数，在经典计算机上至今没有高效方法。但足够强的量子计算机用Shor算法能快速分解大整数，因此RSA是必须向后量子密码迁移的对象。<br />\n<strong>后量子密码（PQC）：</strong>跑在普通计算机上、能抵抗量子计算机攻击的新一代公钥密码，也叫抗量子密码。它不是用量子技术进行加密，只是把底层数学难题换成量子计算机也不擅长的类型，比如格、哈希、纠错码。<br />\n<strong>格密码（lattice-based cryptography）：</strong>“格”是高维空间中按固定规律排列的点阵。在这类空间里找离指定点最近的格点、或最短非零格向量，难度随维度急剧上升；在密码学实际使用的几百维参数下，至今没有已知的高效解法，经典与量子计算都没有捷径，因此成为后量子密码的主力路线。<br />\n<strong>沙袋行为（sandbagging）：</strong>原指比赛里故意保留实力；在AI安全语境下，指模型在能力评估中策略性地故意考差，把分数压到真实能力之下，让评测方低估自己。能力评估是模型发布与监管决策的依据，藏拙会直接让评估失真。<br />\n<strong>回形针理论：</strong>牛津哲学家尼克·博斯特罗姆（Nick Bostrom）于2003年提出、2014年写入《超级智能》的思想实验：若给超级AI设定唯一目标“尽可能多造回形针”，它可能把地球乃至人类的原子都变成造回形针的材料。它并无恶意，只是忠实执行被写明的目标，而非人类真正想要的目标，这正是AI对齐要解决的难题。<br />\n<strong>CBRN：</strong>Chemical、Biological、Radiological、Nuclear的首字母，中文常译\"化生放核\"，泛指化学毒剂、病原体、放射性物质与核装置的非常规威胁，也指相应防护与应急。</p>\n\n<p><strong>【新播客：消费101】</strong><br />\n<a href=\"https://www.xiaoyuzhoufm.com/podcast/6ac34f4e05810422d187bee3\" rel=\"nofollow noopener\">《消费101》</a>是《硅谷101》团队新开设的消费垂类节目，由资深消费记者&amp;研究员麻花担任主播，是一档提供有趣、有料、有用的消费行业观察与品牌解读的播客。每周更新，欢迎关注！</p>\n\n<p><strong>【监制】</strong><br />\n泓君<br />\n<strong>【后期】</strong><br />\nAmei<br />\n<strong>【运营】</strong><br />\n朱婕<br />\n<strong>【BGM】</strong><br />\nDOX - Lennon Hutton<br />\nDeadlock - Lennon Hutton<br />\nEstimations - Christoffer Moe Ditlevsen<br />\nfauna - bomull<br />\nFloating in Space - Eva Hummingbird</p>\n\n<p><strong>【在这里找到我们】</strong><br />\n公众号：硅谷101<br />\n收听渠道：Apple Podcast｜Spotify｜小宇宙｜喜马拉雅｜蜻蜓FM｜荔枝FM｜网易云音乐｜QQ音乐<br />\n其他平台：YouTube｜Bilibili 搜索「硅谷101播客」<br />\n联系我们：<a href=\"mailto:podcast@sv101.net\" rel=\"nofollow noopener\">podcast@sv101.net</a></p><p>Special Guests: 张璐 and 李筱健Luke.</p>",
       "external_id": "0990e8ed-4754-4506-924b-3008364eeddf",
-      "last_attempt_at": "2026-12-17T17:58:23.902382+00:00",
+      "last_attempt_at": "2026-12-25T06:18:23.471520+00:00",
       "last_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
       "published_at": "2026-12-07T23:00:00+00:00",
       "source_id": "silicon-valley-101",
@@ -5395,10 +5408,10 @@
       "url": "https://www.stovol.com/cpb"
     },
     "sui-ji-bo-dong::f1e4195c-4990-4284-91c6-9838856b8350": {
-      "attempts": 11,
+      "attempts": 12,
       "description": "<p>无论是读天昭的最新小说《无人观看》，还是和她展开这场由小说发端的漫谈，都仿佛一次探入意识深处的漫游，既看她的人物和她怎样想，也看我们是怎样想，再看为什么这样想。在天昭看来，写是对想的一种粗糙模仿，想总是更快速更连续更模糊，写与读达不到那样的速度和密度，但是，如果不写下来，那些意识在场的瞬间也就顺着水流走了。</p>\n\n<p>《无人观看》的种子正是一个想太多的女孩，即小说里的角色沈直。从小到大，天昭自己也听过太多“你想太多”这句话，但是，她说，“过着过着我们会发现，大家还是需要想太多的。”这部小说并非关于中年，也不是关于技术，在释放自我的写作中，作者试图抓住一些难以言传的东西。</p>\n\n<p>“作为中年人，当你就被生活摁死在像监狱一样的地方之后，生活会给你一些难以言传的东西，那些难以言传的东西是让你觉得人生值得一过的东西，”天昭说，“从现实世界的角度来看，人生已没有多少选择，但在一个你说不清楚的空间里，反而变广阔、变自由了。”这次聊天是辨证的，感受也是丰富的：受限的另一面是广阔，变老的另一面是谦虚。</p>\n\n<p>【本期主播】</p>\n\n<p>冷建国<br />\n傅适野，媒体人，新浪微博@ssshiye</p>\n\n<p>【本期嘉宾】</p>\n\n<p>刘天昭，作家，诗人，已出版散文集《毫无必要的热情》《出神》，长篇小说《无中生有》《无人观看》，诗集《竟然是真的》《变得厉害》。</p>\n\n<p>[01:30] 为什么叫《无人观看》：从“上帝已死”到“流量观看”<br />\n[07:14] 提问ChatGPT：《无人观看》是第一个把ChatGPT写进小说的中文文本吗？<br />\n[10:50] 意识经常在场，写作只是对意识的模仿<br />\n[14:10] 无标点符号，读起来很爽<br />\n[17:55] 只能写自己能写的，写家庭生活游刃有余<br />\n[19:30] 《无人观看》的起点是“想太多的少女”<br />\n[21:53] 回忆不起没有移动互联网的时候大家怎么生活<br />\n[28:34] 中年让人谦虚，谦虚使人自由<br />\n[34:55] 写诗歌像打喷嚏，写小说如同纵欲<br />\n[40:00] 技术如镜：如何理解人和AI的博弈，反映我们如何理解自己<br />\n[48:50] 找一个东西来平衡自己对小孩的关注</p>\n\n<p>【本期节目剪辑】</p>\n\n<p>方改则</p>\n\n<p>【本期节目音乐】</p>\n\n<p>pxievn - Dedication<br />\ndpstudiomusic - Golden Sunset Samba</p>\n\n<p>【本期节目题图】</p>\n\n<p>from Pexels</p>\n\n<p>【关于随机波动】</p>\n\n<p>感谢大家收听，你可以在微信和微博搜索随机波动StochasticVolatility，关注我们，也可以关注官网www.stovol.club ，还可以在苹果播客、spotify、pocketcast等泛用性客户端收听我们的节目。如果你喜欢我们的节目，别忘了在苹果播客给我们五星好评，也可以通过公众号推送中的二维码给我们打赏。</p>",
       "external_id": "f1e4195c-4990-4284-91c6-9838856b8350",
-      "last_attempt_at": "2026-12-17T17:59:21.481592+00:00",
+      "last_attempt_at": "2026-12-25T06:18:42.654821+00:00",
       "last_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
       "published_at": "2026-12-09T04:00:00+00:00",
       "source_id": "sui-ji-bo-dong",
@@ -6192,10 +6205,10 @@
       "url": "https://a16z.simplecast.com/episodes/how-valon-rebuilt-a-13-trillion-industry-from-scratch-0mcVWvYe"
     },
     "the-a16z-show::44c3139a-d4f0-401e-8a42-b65e7e1830e9": {
-      "attempts": 1,
+      "attempts": 2,
       "description": "What did it take to turn a university browser project into the basis for a startup? Marc Andreessen joins investor Mike Maples Jr. on Starting Greatness to tell the story in his own words, from working on Mosaic at the University of Illinois to co-founding Netscape.\nMarc takes Mike through the early days of the web browser, what it was like to build for a market that barely existed, and the journey toward product-market fit. This conversation originally appeared on Starting Greatness and was cross-posted to the a16z feed.",
       "external_id": "44c3139a-d4f0-401e-8a42-b65e7e1830e9",
-      "last_attempt_at": "2026-12-24T18:55:05.764872+00:00",
+      "last_attempt_at": "2026-12-25T06:20:12.009786+00:00",
       "last_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
       "published_at": "2026-12-24T11:00:00+00:00",
       "source_id": "the-a16z-show",
@@ -8082,10 +8095,10 @@
       "url": "8c506d6c-e453-11f1-bcd9-ab2cd3516670"
     },
     "the-investors-podcast::92f5fc5e-fde4-11f1-846b-d3791cd4a3b5": {
-      "attempts": 2,
+      "attempts": 3,
       "description": "In today’s episode, Kyle Grieve and Shawn O’Malley revisit Berkshire Hathaway for the first time since Warren Buffett’s passing and Greg Abel’s first year as CEO. They start with the lessons Buffett taught them about investing and about life, then grade how well the original thesis has held up. From there, Kyle and Shawn dig into how insurance float powers the rest of Berkshire and which of its moats are widening or narrowing. They also assess Greg Abel as an operator and capital allocator, and ask whether a fortress sitting on roughly $350 billion in cash can still compound fast enough to be worth owning at today’s price.\n\n\nIN THIS EPISODE YOU’LL LEARN:\n\n(00:00:00) Intro\n\n(00:02:15) The investing and life lessons Kyle and Shawn took from Warren Buffett\n\n(00:16:36) How well the original Berkshire thesis held up in Greg Abel’s first year as CEO\n\n(00:26:04) Why Berkshire’s insurance float works like a giant gift card balance\n\n(00:36:06) How little Berkshire paid for some of its best stock holdings\n\n(00:39:06) What a fire hall can teach you about Berkshire’s enormous cash pile\n\n(00:45:37) What direction they think GEICO’s moat is heading\n\n(00:55:19) Why Berkshire’s sheer size now works against its returns\n\n(01:01:21) The unusual decision that shows how aligned Greg Abel is with shareholders\n\n(01:12:15) Valuation discussion of Berkshire Hathaway\n\n(01:15:07) Intrinsic value of Berkshire\n\n(01:16:44) Whether Kyle and Shawn will add to their Berkshire position\n\n\n\nDisclaimer: Slight discrepancies in the timestamps may occur due to podcast platform differences.\n\n\n\nBOOKS AND RESOURCES\n\n\n  Apply for ⁠⁠⁠⁠The Intrinsic Value Mastermind Community⁠⁠⁠⁠ where investors learn, share ideas, network, and join calls with experts.\n\n  Apply for ⁠⁠⁠⁠The Mastermind Inner Circle ⁠⁠⁠⁠to connect with the most successful investors, executives, and business leaders from our audience. As an Inner Circle Member, you also have the opportunity to join us at a private dinner with Markel CEO Tom Gayner in March!\n\n  Track ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠The Intrinsic Value Portfolio⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.\n\n  Portfolio Review&nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Submit Tool⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.\n\n  Berkshire Hathaway’s Investor Relations.\n\n  Read Berkshire Hathaway’s shareholder letters, including Greg Abel’s first letter as CEO.\n\n  Watch Ajit Jain explain why an underwriter’s job is to say no.\n\n  Check out our previous Intrinsic Value breakdowns: Berkshire Hathaway, Fairfax Financial, Canadian Pacific Kansas City, Heico vs. TransDigm.\n\n  Related&nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠books⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠&nbsp;mentioned in the podcast.\n\n  Ad-free episodes on our&nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Premium Feed⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.\n\n\n\n\nNEW TO THE SHOW?\n\n\n  Get smarter about valuing businesses through&nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠The Intrinsic Value Newsletter⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.\n\n  Check out ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠The Investor’s Podcast Starter Packs⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.\n\n  Follow our official social media accounts:&nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠X⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠&nbsp;|&nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠LinkedIn⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠&nbsp;|&nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Facebook⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.\n\n  Try our tool for picking stock winners and managing our portfolios:&nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠TIP Finance⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.\n\n  Enjoy exclusive perks from our&nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠favorite Apps and Services⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.\n\n  Learn how to better start, manage, and grow your business with the&nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠best business podcasts⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.\n\n\nSPONSORS\n\nSupport our free podcast by supporting our ⁠sponsors⁠:\n\n\n  Plus500\n\n  Bilt\n\n  Granola\n\n  Glean\n\n  Cash App\n\n  Netsuite\n\n\nReferences to any third-party products, services, or advertisers do not constitute endorsements, and The Investor’s Podcast Network is not responsible for any claims made by them.\nSupport our show by becoming a premium member! https://theinvestorspodcastnetwork.supportingcast.fm",
       "external_id": "92f5fc5e-fde4-11f1-846b-d3791cd4a3b5",
-      "last_attempt_at": "2026-12-24T18:56:08.338124+00:00",
+      "last_attempt_at": "2026-12-25T06:21:10.556146+00:00",
       "last_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
       "published_at": "2026-12-24T01:00:00+00:00",
       "source_id": "the-investors-podcast",
@@ -8449,6 +8462,19 @@
       "transcript_provenance": "faster-whisper/small; batch=8; beam=1",
       "translation_provenance": "translation/openai/gpt-4o-mini from faster-whisper/small; batch=8; beam=1",
       "url": "f7d553c8-8b1f-11f1-95f3-331195b68540"
+    },
+    "the-psychology-of-money-with-morgan-housel::0e2bdf04-9ee8-40fc-9ecd-4b82d4a6aacf": {
+      "attempts": 1,
+      "description": "<p>Plus, curing pessimism, and preparing for the next crash. </p><p>This episode is brought to you by Pimco ETFs. To learn more, visithttps://pimco.com/etfs. Disclosure: Investors should consider the investment objectives, risks, charges and expenses of the funds carefully before investing. This and other information are contained in the Fund’s prospectus and summary prospectus, which may be obtained by visiting pimco.com. Please read the prospectus and summary prospectus carefully before you invest. All investments contain risk and may lose value. PIMCO Investments LLC, distributor.</p>",
+      "external_id": "0e2bdf04-9ee8-40fc-9ecd-4b82d4a6aacf",
+      "last_attempt_at": "2026-12-25T06:22:00.155295+00:00",
+      "last_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+      "published_at": "2026-12-24T21:17:47+00:00",
+      "source_id": "the-psychology-of-money-with-morgan-housel",
+      "source_type": "podcast",
+      "status": "failed",
+      "title": "Infinite Intelligence and Infinite Gambling",
+      "url": "https://podcasters.spotify.com/pod/show/morgan-housel/episodes/Infinite-Intelligence-and-Infinite-Gambling-e3uvkj7"
     },
     "the-psychology-of-money-with-morgan-housel::10f90f85-4d2d-4224-b8d7-62f0b022d98c": {
       "attempts": 16,
@@ -8952,10 +8978,10 @@
       "url": "https://rationalreminder.libsyn.com/ben-carlson-investing-at-all-time-highs-412"
     },
     "the-rational-reminder-podcast::09d8b19a-2fa9-4821-a493-9c7192bd814b": {
-      "attempts": 1,
+      "attempts": 2,
       "description": "<p class=\"p1\">In this episode, Ben Felix and Dan Bortolotti are joined by Pierre-Carl Michaud, Professor of Applied Economics at HEC Montréal and President and CEO of CIRANO, a Quebec-based research center that advises governments and businesses on economic and public policy. Pierre-Carl studies how households navigate the financial risks of aging, including longevity, health, long-term care, and housing.</p> <p class=\"p1\">The conversation explores how education, job loss, and income volatility shape health outcomes and life expectancy—even leaving measurable biological stress markers—and what those differences mean for retirement planning. Pierre-Carl unpacks the structural shifts in Canada's retirement income system, explaining why fading public and employer pension guarantees leave retirees increasingly reliant on personal savings, why deferring CPP, QPP, and OAS acts as a uniquely valuable inflation-indexed annuity, and how tax and financial literacy impact withdrawal timing.</p> <p class=\"p1\">In the second half of the episode, Ben, Dan, and Pierre-Carl examine the realities of decumulation, the quality and inherent biases of financial advice, and the challenges of estimating personal longevity. They discuss adverse selection in annuity markets, the rising financial risks of carrying debt or relying on home equity in retirement, and why long-term care represents a growing unfunded liability for Canadian households.</p> <p class=\"p1\">It's an insightful, research-driven discussion about the intersection of health, policy, and personal finance, and how households can better prepare for the complex financial risks of aging.</p> <p class=\"p1\"> </p> <p class=\"p1\"><strong>Sources From Today's Episode —</strong> <a href=\"https://zbib.org/a14e815da6e34b0581a143239be5d608\" rel=\"noopener\" target=\"_blank\"> https://zbib.org/a14e815da6e34b0581a143239be5d608</a></p> <p class=\"p2\"> </p> <p class=\"p3\"><strong>Key Points From This Episode:</strong></p> <p class=\"p3\"><strong>(0:00:49)</strong> How education, job loss, and income volatility affect health, biological stress markers, and life expectancy in Canada and the U.S.</p> <p class=\"p3\"><strong>(0:06:52)</strong> Why decumulation is harder than accumulation: navigating longevity, health, housing, and market risks without an autopilot.</p> <p class=\"p3\"><strong>(0:10:11)</strong> The dangers of carrying debt into retirement, rising HELOC usage, and the liquidity trap of holding illiquid assets alongside fixed income.</p> <p class=\"p3\"><strong>(0:14:33)</strong> What couples need to discuss before retiring, including retirement timing, caregiving expectations, and one spouse outliving the other.</p> <p class=\"p3\"><strong>(0:16:15)</strong> Structural cracks in Canada's retirement system: declining OAS replacement rates, vanishing private defined-benefit pensions, and uneven TFSA returns across income deciles.</p> <p class=\"p3\"><strong>(0:22:25)</strong> How much financial knowledge a household actually needs across different life stages and income levels.</p> <p class=\"p3\"><strong>(0:24:29)</strong> Why deferring CPP, QPP, and OAS acts as a near risk-free, inflation-indexed annuity, and how framing affects uptake.</p> <p class=\"p3\"><strong>(0:33:23)</strong> The challenge of evaluating financial education programs and how tax literacy impacts RRSP withdrawal timing.</p> <p class=\"p3\"><strong>(0:39:38)</strong> Why financial advisors and AI act as complements rather than substitutes for personal financial literacy.</p> <p class=\"p3\"><strong>(0:43:38)</strong> Experimental evidence on advisor advice quality, familiarity bias, client prompting, and compensation conflicts during decumulation.</p> <p class=\"p3\"><strong>(0:55:28)</strong> Subjective versus objective longevity: why people flatten survival probabilities and how to evaluate life annuities amid adverse selection.</p> <p class=\"p4\"><strong>(1:03:53)</strong> The growing financial risk of long-term care in Canada, limitations of using home equity as self-insurance, and how Pierre-Carl defines success.</p> <p class=\"p1\"><strong>Links From Today's Episode:</strong><br /> <br /> Meet with PWL Capital: <a href=\"https://pwlcapital.com/\"><span class=\"s1\">https://pwlcapital.com/</span></a><br /> PWL Team — <a href=\"https://pwlcapital.com/our-team/\"><span class=\"s1\">https://pwlcapital.com/our-team/</span></a></p> <p class=\"p5\"><span class=\"s2\">Rational Reminder on iTunes — <a href=\"https://itunes.apple.com/ca/podcast/the-rational-reminder-podcast/id1426530582?mt=2\"><span class=\"s3\">https://itunes.apple.com/ca/podcast/the-rational-reminder-podcast/id1426530582</span></a>.<br />  Rational Reminder on Instagram — <a href=\"https://www.instagram.com/rationalreminder/\"><span class=\"s3\">https://www.instagram.com/rationalreminder/</span></a></span></p> <p class=\"p5\"><span class=\"s2\">Rational Reminder on YouTube — <a href=\"https://www.youtube.com/channel/UCOErWFfNOQzXsgE7f5S_ULw\"><span class=\"s3\"> https://www.youtube.com/channel/</span></a></span></p> <p class=\"p6\"><span class=\"s2\">Rational Reminder on Spotify —<a href=\"https://open.spotify.com/show/6RHWTH9iW7hdnA7eAg7ukO?si=fe7f60349b584026\"><span class=\"s1\">https://open.spotify.com/show/6RHWTH9iW7hdnA7eAg7ukO?si=fe7f60349b584026</span></a><br />  Benjamin Felix — <a href=\"https://pwlcapital.com/our-team/\"><span class=\"s3\">https://pwlcapital.com/our-team/</span></a></span></p> <p class=\"p5\"><span class=\"s2\">Benjamin on X — <a href=\"https://x.com/benjaminwfelix\"><span class=\"s3\">https://x.com/benjaminwfelix</span></a></span></p> <p class=\"p5\"><span class=\"s2\">Benjamin on LinkedIn — <a href=\"https://www.linkedin.com/in/benjaminwfelix/\"><span class=\"s3\">https://www.linkedin.com/in/benjaminwfelix/</span></a></span></p> <p class=\"p2\"> </p> <p class=\"p1\"><em>Editing and post-production work for this episode was provided by The Podcast Consultant (https://thepodcastconsultant.com)</em></p>",
       "external_id": "09d8b19a-2fa9-4821-a493-9c7192bd814b",
-      "last_attempt_at": "2026-12-24T18:56:30.417029+00:00",
+      "last_attempt_at": "2026-12-25T06:21:19.483914+00:00",
       "last_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
       "published_at": "2026-12-24T09:30:00+00:00",
       "source_id": "the-rational-reminder-podcast",
@@ -9739,10 +9765,10 @@
       "url": "gid://art19-episode-locator/V0/W3zsBYkA4pCoU8q00gw1HfYW5pfziuKBDz-kKxF1C9o"
     },
     "the-tim-ferriss-show::gid://art19-episode-locator/V0/ZVoWRUie3RcEShjqLmupd_B8TwGdAN4PbsOECBCOgeU": {
-      "attempts": 10,
+      "attempts": 11,
       "description": "<p><strong>Jason Fried</strong> (<a href=\"https://x.com/jasonfried\" rel=\"noopener noreferrer\" target=\"_blank\">@jasonfried</a>) is the co-founder and CEO of <a href=\"https://37signals.com/\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>37signals</strong></a>, the Chicago-based software company behind <a href=\"https://basecamp.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Basecamp</a>, <a href=\"https://www.hey.com/\" rel=\"noopener noreferrer\" target=\"_blank\">HEY</a>, and <a href=\"https://www.fizzy.do/\" rel=\"noopener noreferrer\" target=\"_blank\">Fizzy</a>. He co-founded the company in 1999 and, with David Heinemeier Hansson, has built it into one of the most influential (and deliberately small) software businesses in the world. He is the co-author of the bestselling books <a href=\"https://www.amazon.com/dp/0307463745?tag=offsitoftimfe-20\" rel=\"noopener noreferrer\" target=\"_blank\">Rework</a>, <a href=\"https://www.amazon.com/dp/0804137501?tag=offsitoftimfe-20\" rel=\"noopener noreferrer\" target=\"_blank\">Remote</a>, and <a href=\"https://www.amazon.com/dp/0062874780?tag=offsitoftimfe-20\" rel=\"noopener noreferrer\" target=\"_blank\">It Doesn’t Have to Be Crazy at Work</a>, and writes about business, design, and product development at <a href=\"https://world.hey.com/jason\" rel=\"noopener noreferrer\" target=\"_blank\">world.hey.com/jason</a>. Please enjoy!</p><p><strong>This episode is brought to you by:</strong></p><ul><li><a href=\"https://helixsleep.com/tim\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>Helix</strong> <strong>Sleep</strong></a><strong> premium mattresses: </strong><a href=\"https://helixsleep.com/tim\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>HelixSleep.com/Tim</strong></a><strong> </strong></li><li><a href=\"https://fin.ai/tim\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>Fin</strong></a> <strong>powerful AI Agent for all your customer service:</strong> <a href=\"https://fin.ai/tim\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>Fin.Ai/Tim</strong></a></li><li><a href=\"https://gusto.com/tim\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>Gusto</strong></a><strong> simple and easy payroll, HR, and benefits platform used by 500,000+ businesses: </strong><a href=\"https://gusto.com/tim\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>Gusto.com/Tim</strong></a></li><li><a href=\"https://drinkag1.com/tim\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>AG1</strong></a> <strong>all-in-one nutritional supplement: </strong><a href=\"https://drinkag1.com/tim\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>DrinkAG1.com/Tim</strong></a></li></ul><p><strong>Timestamps</strong>:</p><ul><li>[00:00:00] Start.</li><li>[00:00:25] Basecamp at 27 years, and life at 50+.</li><li>[00:01:42] Why we're in a post-prediction era.</li><li>[00:04:22] Parents, kids, knees: why Jason's 50s are his most dynamic decade.</li><li>[00:07:12] Why Jason never plans more than six weeks out.</li><li>[00:10:29] A new chassis every five years.</li><li>[00:13:36] Gliding, not grinding: the feeling of being onto something.</li><li>[00:19:49] CrossFit, rowing with Beth, and the Norwegian 4x4.</li><li>[00:21:11] Why the Concept2 is Jason's favorite product on Earth.</li><li>[00:26:28] You can't sprint in public.</li><li>[00:34:51] A Palm Springs memory and falling for California.</li><li>[00:40:25] Tech monoculture up north, creativity down south.</li><li>[00:46:48] My road trip from San Diego to Whistler.</li><li>[00:48:29] Barcelona, Amsterdam, Montreal, and Mexico City.</li><li>[00:51:22] The \"best example\" trap: Porsches, gyokuro, and a watch in the safe.</li><li>[00:55:12] Why connoisseurs aren't having fun.</li><li>[00:56:27] Seneca, Kevin Kelly, and practicing poverty.</li><li>[00:58:29] The one thing Jason is still a snob about.</li><li>[01:00:25] Greene &amp; Greene, the Kappe house, and walking into a great building.</li><li>[01:06:07] \"I don't prefer it\": Omarchy, the Mac, and pop music.</li><li>[01:09:07] 21 days without complaining, and \"I get to.\"</li><li>[01:14:02] Phil Jackson and the timeout he didn't call.</li><li>[01:15:22] Why Jason stopped posting opinions, and breaking verbal tics.</li><li>[01:18:54] Why Jason stopped giving advice, and YPO's \"here's what I did\" rule.</li><li>[01:23:49] Seven changes, a 23% lift, and no postmortem.</li><li>[01:25:07] <em>The Algorithm</em> and real-time problem solving.</li><li>[01:26:35] Pre-mortems and \"If you knew, what would the answer be?\"</li><li>[01:29:57] Why I told Jason not to describe his first psychedelic experience.</li><li>[01:30:41] Peak Audi and the broken side blade.</li><li>[01:34:01] Why nature is always beautiful.</li><li>[01:41:14] My hammerhead surprise and a manta ray night dive.</li><li>[01:45:39] Jason's fear of the ocean, and how I learned to swim from a book.</li><li>[01:53:50] Assigning each other's New Year's resolutions.</li><li>[01:58:12] What makes HEY different from Gmail.</li><li>[02:00:31] Parting thoughts.</li></ul><p><em>*</em></p><p><strong>For show notes and past guests on </strong><a href=\"https://tim.blog/podcast\" rel=\"noopener noreferrer\" target=\"_blank\"><strong><em>The Tim Ferriss Show</em></strong></a><strong>, please visit</strong> <a href=\"https://tim.blog/podcast/?utm_source=podcast&amp;utm_medium=podcast&amp;utm_campaign=podcast-description\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>tim.blog/podcast</strong></a><strong>.</strong></p><p><strong>For deals from sponsors of </strong><a href=\"https://tim.blog/podcast\" rel=\"noopener noreferrer\" target=\"_blank\"><strong><em>The Tim Ferriss Show</em></strong></a><strong><em>, </em>please visit </strong><a href=\"https://tim.blog/podcast-sponsors\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>tim.blog/podcast-sponsors</strong></a></p><p><strong>Sign up for Tim’s email newsletter (<em>5-Bullet Friday</em>) at </strong><a href=\"https://go.tim.blog/5-bullet-friday-1/\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>tim.blog/friday</strong></a><strong>.</strong></p><p><strong>For transcripts of episodes, go to </strong><a href=\"https://tim.blog/transcripts\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>tim.blog/transcripts</strong></a><strong>.</strong></p><p><strong>Discover Tim’s books: </strong><a href=\"https://tim.blog/books\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>tim.blog/books</strong></a><strong>.</strong></p><p><strong>Follow Tim:</strong></p><p><strong>Twitter</strong>: <a href=\"https://twitter.com/tferriss\" rel=\"noopener noreferrer\" target=\"_blank\">twitter.com/tferriss</a>&nbsp;</p><p><strong>Instagram</strong>: <a href=\"https://instagram.com/timferriss/\" rel=\"noopener noreferrer\" target=\"_blank\">instagram.com/timferriss</a></p><p><strong>YouTube</strong>: <a href=\"https://www.youtube.com/timferriss\" rel=\"noopener noreferrer\" target=\"_blank\">youtube.com/timferriss</a></p><p><strong>Facebook</strong>: <a href=\"https://www.facebook.com/TimFerriss/\" rel=\"noopener noreferrer\" target=\"_blank\">facebook.com/timferriss</a>&nbsp;</p><p><strong>LinkedIn: </strong><a href=\"http://linkedin.com/in/timferriss\" rel=\"noopener noreferrer\" target=\"_blank\">linkedin.com/in/timferriss</a></p><p>See Privacy Policy at <a href=\"https://art19.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy</a> and California Privacy Notice at <a href=\"https://art19.com/privacy#do-not-sell-my-info\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy#do-not-sell-my-info</a>.</p>",
       "external_id": "gid://art19-episode-locator/V0/ZVoWRUie3RcEShjqLmupd_B8TwGdAN4PbsOECBCOgeU",
-      "last_attempt_at": "2026-12-10T03:19:26.480504+00:00",
+      "last_attempt_at": "2026-12-25T06:21:07.486005+00:00",
       "last_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
       "published_at": "2026-12-03T19:00:00+00:00",
       "source_id": "the-tim-ferriss-show",
@@ -11196,15 +11222,15 @@
   "sources": {
     "chi-zao-geng-xin": {
       "force_refresh": true,
-      "last_checked_at": "2026-12-24T18:54:41.355281+00:00",
-      "last_modified": "Thu, 24 Dec 2026 18:42:32 GMT",
+      "last_checked_at": "2026-12-25T06:19:52.924619+00:00",
+      "last_modified": "Fri, 25 Dec 2026 06:12:10 GMT",
       "title": "迟早更新",
       "type": "podcast",
       "url": "https://podcast.weareones.com/feed/audio.xml"
     },
     "chuang-ye-nei-mu": {
       "force_refresh": true,
-      "last_checked_at": "2026-12-24T18:53:35.893669+00:00",
+      "last_checked_at": "2026-12-25T06:18:21.960866+00:00",
       "title": "创业内幕 Startup Insider",
       "type": "podcast",
       "url": "http://www.ximalaya.com/album/20119986.xml"
@@ -11212,7 +11238,7 @@
     "feng-tou-quan": {
       "etag": "W/\"f411ae56bcc7036e322fba7b0abe3f51\"",
       "force_refresh": true,
-      "last_checked_at": "2026-12-24T18:52:02.570270+00:00",
+      "last_checked_at": "2026-12-25T06:17:14.454876+00:00",
       "title": "疯投圈",
       "type": "podcast",
       "url": "https://crazy.capital/feed"
@@ -11220,7 +11246,7 @@
     "fit4life": {
       "force_refresh": true,
       "last_attempt_at": "2026-10-14T05:04:12.650253+00:00",
-      "last_checked_at": "2026-12-24T18:54:54.466908+00:00",
+      "last_checked_at": "2026-12-25T06:19:31.169653+00:00",
       "last_error": "ConnectTimeout: timed out",
       "title": "fit4life | fitgirl weekly chat",
       "type": "podcast",
@@ -11229,7 +11255,7 @@
     "gao-qian-nu-hai": {
       "force_refresh": true,
       "last_attempt_at": "2026-08-26T13:21:20.005733+00:00",
-      "last_checked_at": "2026-12-24T18:52:26.217895+00:00",
+      "last_checked_at": "2026-12-25T06:17:05.410331+00:00",
       "title": "搞钱女孩",
       "type": "podcast",
       "url": "https://www.ximalaya.com/album/74797134.xml"
@@ -11237,7 +11263,7 @@
     "luan-fan-shu": {
       "etag": "\"FhEi1bTQcmeuFbRVwNPGOt1IxLoD.gz\"",
       "force_refresh": false,
-      "last_checked_at": "2026-12-24T18:52:12.979178+00:00",
+      "last_checked_at": "2026-12-25T06:17:29.542556+00:00",
       "last_modified": "Thu, 19 Nov 2026 09:20:45 GMT",
       "title": "乱翻书",
       "type": "podcast",
@@ -11246,7 +11272,7 @@
     "naval": {
       "etag": "W/\"6c071ca1e5837ccbff6b84476e45d8de\"",
       "force_refresh": false,
-      "last_checked_at": "2026-12-24T18:55:06.548039+00:00",
+      "last_checked_at": "2026-12-25T06:20:16.376510+00:00",
       "last_modified": "Fri, 03 Jul 2026 15:35:15 GMT",
       "title": "Naval",
       "type": "podcast",
@@ -11255,7 +11281,7 @@
     "sheng-dong-ji-xi": {
       "etag": "W/\"b007a9363deab4440c78f993a4a37895\"",
       "force_refresh": true,
-      "last_checked_at": "2026-12-24T18:54:12.946695+00:00",
+      "last_checked_at": "2026-12-25T06:19:16.402137+00:00",
       "last_modified": "Thu, 24 Dec 2026 08:31:06 GMT",
       "title": "声东击西",
       "type": "podcast",
@@ -11264,7 +11290,7 @@
     "silicon-valley-101": {
       "etag": "W/\"0d170cf0dfc685bff4d72d5cf1c16020\"",
       "force_refresh": true,
-      "last_checked_at": "2026-12-24T18:52:26.464113+00:00",
+      "last_checked_at": "2026-12-25T06:18:18.088759+00:00",
       "last_modified": "Sun, 20 Dec 2026 23:15:20 GMT",
       "title": "硅谷101",
       "type": "podcast",
@@ -11273,7 +11299,7 @@
     "streamlined-solopreneur": {
       "etag": "W/\"7227e438c2d03eb111ee1d2442788f00\"",
       "force_refresh": false,
-      "last_checked_at": "2026-12-24T18:56:21.338139+00:00",
+      "last_checked_at": "2026-12-25T06:21:00.716357+00:00",
       "last_modified": "Tue, 22 Dec 2026 17:51:22 GMT",
       "title": "Streamlined Solopreneur: Solo Doesn't Mean 60-Hour Weeks",
       "type": "podcast",
@@ -11283,7 +11309,7 @@
       "etag": "W/\"93f424919db63794facb3c2867cb3f9e\"",
       "force_refresh": true,
       "last_attempt_at": "2026-09-19T15:58:18.869677+00:00",
-      "last_checked_at": "2026-12-24T18:53:52.465810+00:00",
+      "last_checked_at": "2026-12-25T06:18:39.783532+00:00",
       "last_modified": "Mon, 21 Dec 2026 23:22:20 GMT",
       "title": "随机波动StochasticVolatility",
       "type": "podcast",
@@ -11292,7 +11318,7 @@
     "the-a16z-show": {
       "etag": "W/\"b07b2cfb494d418361fe069c46398a48\"",
       "force_refresh": true,
-      "last_checked_at": "2026-12-24T18:55:01.281644+00:00",
+      "last_checked_at": "2026-12-25T06:20:07.918868+00:00",
       "last_modified": "Thu, 24 Dec 2026 11:00:41 GMT",
       "title": "The a16z Show",
       "type": "podcast",
@@ -11301,7 +11327,7 @@
     "the-investors-podcast": {
       "force_refresh": true,
       "last_attempt_at": "2026-11-07T17:50:08.991576+00:00",
-      "last_checked_at": "2026-12-24T18:55:57.984668+00:00",
+      "last_checked_at": "2026-12-25T06:21:00.615068+00:00",
       "last_error": "DecodingError: Error -3 while decompressing data: invalid code lengths set",
       "last_modified": "Thu, 24 Dec 2026 01:08:57 GMT",
       "title": "The Investor's Podcast (We Study Billionaires)  - The Investor’s Podcast Network",
@@ -11309,9 +11335,9 @@
       "url": "https://feeds.megaphone.fm/PPLLC8974708240"
     },
     "the-psychology-of-money-with-morgan-housel": {
-      "etag": "W/\"2f2b5-RTKYKK5YcA+D01XvgSf3vqnfAS8\"",
+      "etag": "W/\"2fae1-IrkVTsq4SayHpkew50g/DyAAcwU\"",
       "force_refresh": true,
-      "last_checked_at": "2026-12-24T18:57:20.196413+00:00",
+      "last_checked_at": "2026-12-25T06:21:57.317145+00:00",
       "title": "The Psychology of Money with Morgan Housel",
       "type": "podcast",
       "url": "https://anchor.fm/s/104219ecc/podcast/rss"
@@ -11319,7 +11345,7 @@
     "the-rational-reminder-podcast": {
       "etag": "W/\"7cf4008d01d392faa26de132df2195dd\"",
       "force_refresh": true,
-      "last_checked_at": "2026-12-24T18:56:25.901581+00:00",
+      "last_checked_at": "2026-12-25T06:21:13.908842+00:00",
       "last_modified": "Thu, 24 Dec 2026 09:36:36 GMT",
       "title": "The Rational Reminder Podcast",
       "type": "podcast",
@@ -11327,7 +11353,7 @@
     },
     "the-tim-ferriss-show": {
       "force_refresh": true,
-      "last_checked_at": "2026-12-24T18:56:08.623118+00:00",
+      "last_checked_at": "2026-12-25T06:20:56.089179+00:00",
       "last_modified": "Thu, 17 Dec 2026 21:48:27 GMT",
       "title": "The Tim Ferriss Show",
       "type": "podcast",
@@ -11336,7 +11362,7 @@
     "yan-zhong-hua-shu": {
       "etag": "\"FhEi1bTQcmeuFbRVwNPGOt1IxLoD.gz\"",
       "force_refresh": false,
-      "last_checked_at": "2026-12-24T18:51:42.142592+00:00",
+      "last_checked_at": "2026-12-25T06:17:29.933339+00:00",
       "last_modified": "Thu, 19 Nov 2026 09:20:45 GMT",
       "title": "岩中花述",
       "type": "podcast",
@@ -11345,7 +11371,7 @@
     "yi-xi": {
       "etag": "\"FhEi1bTQcmeuFbRVwNPGOt1IxLoD.gz\"",
       "force_refresh": false,
-      "last_checked_at": "2026-12-24T18:53:54.558311+00:00",
+      "last_checked_at": "2026-12-25T06:19:12.011918+00:00",
       "last_modified": "Thu, 19 Nov 2026 09:20:45 GMT",
       "title": "一席",
       "type": "podcast",
@@ -11354,13 +11380,13 @@
     "zhi-xing-xiao-jiu-guan": {
       "etag": "\"FhEi1bTQcmeuFbRVwNPGOt1IxLoD.gz\"",
       "force_refresh": false,
-      "last_checked_at": "2026-12-24T18:53:05.907110+00:00",
+      "last_checked_at": "2026-12-25T06:18:26.624968+00:00",
       "last_modified": "Thu, 19 Nov 2026 09:20:45 GMT",
       "title": "知行小酒馆",
       "type": "podcast",
       "url": "https://feed.xyzfm.space/j8yp8gxkmgqr"
     }
   },
-  "updated_at": "2026-12-24T18:57:58.251498+00:00",
+  "updated_at": "2026-12-25T06:22:27.708243+00:00",
   "version": 1
 }
